@@ -12122,12 +12122,31 @@ body.theme-light .event-tile-date {
                 const kpiRent = document.getElementById('kpiIfrRentAcum');
                 const kpiRentSub = document.getElementById('kpiIfrRentSub');
                 const kpiDdSub = document.getElementById('kpiIfrDrawdownSub');
+                const series = getSeries();
+                const nPregoes = series.length > 1 ? series.length - 1 : 0;
+                const lastS = series.length > 0 ? series[series.length - 1] : null;
+                const cotaAtual = (rent.cota && rent.cota > 0) ? rent.cota : (lastS && lastS.cota > 0 ? lastS.cota : (1 + (rent.rent_acum || 0) / 100));
+                let rentAnual = rent.rent_anualizada;
+                if (rentAnual === undefined || rentAnual === null || (rentAnual === 0 && (rent.rent_acum || 0) !== 0)) {
+                    if (lastS && lastS.r_anual !== undefined && lastS.r_anual !== null && lastS.r_anual !== 0) {
+                        rentAnual = lastS.r_anual;
+                    } else if (nPregoes > 0 && cotaAtual > 0) {
+                        rentAnual = (Math.pow(cotaAtual, 252 / nPregoes) - 1) * 100;
+                    } else {
+                        rentAnual = 0;
+                    }
+                }
+                let ibovAnual = rent.ibov_anualizada;
+                if ((ibovAnual === undefined || ibovAnual === null || (ibovAnual === 0 && (rent.ibov_acum || 0) !== 0)) && nPregoes > 0 && rent.ibov_acum !== undefined && rent.ibov_acum !== null) {
+                    const ibovFactor = 1 + (rent.ibov_acum / 100);
+                    if (ibovFactor > 0) ibovAnual = (Math.pow(ibovFactor, 252 / nPregoes) - 1) * 100;
+                }
                 if (kpiRent) {
                     kpiRent.innerText = formatPct(rent.rent_acum);
                     kpiRent.className = 'ifr-kpi-val ' + (rent.rent_acum >= 0 ? 'pos' : 'neg');
                 }
-                if (kpiRentSub) kpiRentSub.innerText = `Anualizada: ${formatPct(rent.rent_anualizada || 0)} a.a. · Dia: ${formatPct(rent.rent_dia)} · Mês: ${formatPct(rent.rent_mes)}`;
-                if (kpiDdSub) kpiDdSub.innerText = `IBOV: ${formatPct(rent.ibov_acum)} (${formatPct(rent.ibov_anualizada || 0)} a.a.) · Alpha: ${formatPct(rent.alpha_acum)} · Max DD: ${formatPct(rent.max_drawdown, false)}`;
+                if (kpiRentSub) kpiRentSub.innerText = `Anualizada: ${formatPct(rentAnual || 0)} a.a. · Dia: ${formatPct(rent.rent_dia)} · Mês: ${formatPct(rent.rent_mes)}`;
+                if (kpiDdSub) kpiDdSub.innerText = `IBOV: ${formatPct(rent.ibov_acum)} (${formatPct(ibovAnual || 0)} a.a.) · Alpha: ${formatPct(rent.alpha_acum)} · Max DD: ${formatPct(rent.max_drawdown, false)}`;
 
                 // 6. Eficiência & Radar
                 const ef = ult ? ult.eficiencia : { taxa_acerto: cfg.taxa_acerto_pct || 0, vencedoras: cfg.total_gains || 0, perdedoras: cfg.total_stops || 0, profit_factor: 0, retorno_medio_capital_pct: 0 };
