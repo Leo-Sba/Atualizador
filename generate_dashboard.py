@@ -3199,42 +3199,42 @@ body.theme-light .event-tile-date {
     <div class="container">
 
 
-        <!-- Barra de Navegação Superior (Abas: Detalhada vs Heatmap Geral) -->
+        <!-- Barra de Navegação Superior -->
         <div class="app-tab-nav">
-            <div class="brand" title="Dashboard Fundamentalista B3 / CVM"><span class="brand-mark">P/L</span><span class="brand-text"><strong>Fundamentalista</strong><small>B3 · CVM</small></span></div><span class="app-tab-divider"></span>
+            <div class="brand" onclick="switchAppTab('home')" style="cursor:pointer;" title="Voltar para a página inicial"><span class="brand-mark">P/L</span><span class="brand-text"><strong>Fundamentalista</strong><small>B3 · CVM</small></span></div><span class="app-tab-divider"></span>
             <button class="app-tab-btn active" id="btnTabDetail" onclick="switchAppTab('detail')">
-                📈 <span>Visão Detalhada do Ativo</span>
+                <span>Visão Detalhada</span>
             </button>
             <button class="app-tab-btn" id="btnTabHeatmap" onclick="switchAppTab('heatmap')">
-                🗺️ <span>Heatmap de Mercado (P/L)</span>
+                <span>Heatmap</span>
                 <span class="sector-count-badge" id="badgeTotalStocksHeatmap">126 Ações</span>
             </button>
             <button class="app-tab-btn" id="btnTabEvents" onclick="switchAppTab('events')">
-                🔄 <span>Splits, Inplits & Eventos</span>
+                <span>Eventos</span>
                 <span class="sector-count-badge" id="badgeTotalEventsTab">233 Eventos</span>
             </button>
             <button class="app-tab-btn" id="btnTabMacro" onclick="switchAppTab('macro')">
-                🏛️ <span>Macro & Juros</span>
+                <span>Macro &amp; Juros</span>
                 <span class="sector-count-badge" id="badgeMacroSelic">--%</span>
             </button>
             <button class="app-tab-btn" id="btnTabIfr" onclick="switchAppTab('ifr')">
-                ⚡ <span>Entradas &gt; IFR</span>
+                <span>Entradas IFR</span>
                 <span class="sector-count-badge" id="badgeTotalAtivosIfr" style="display:inline-flex; align-items:center; gap:6px;">
                     <span class="ifr-pulse-dot"></span>
                     <span id="badgeIfrCountText">5 Ativos</span>
                 </span>
             </button>
             <button class="app-tab-btn" id="btnTabLearn" onclick="switchAppTab('learn')">
-                🎓 <span>APRENDA A INVESTIR</span>
+                <span>Aprenda</span>
                 <span class="sector-count-badge" id="badgeLearnProgress">0/6</span>
             </button>
             <button class="app-tab-btn" id="btnTabCycles" onclick="switchAppTab('cycles')">
-                🔄 <span>Ciclos Econômicos</span>
+                <span>Ciclos</span>
             </button>
 
             <!-- Alternador Global de Tema (Botão Único: 🌙 Escuro / ☀️ Claro) -->
             <div class="app-tab-theme-toggle" style="display: inline-flex; align-items: center; gap: 6px;">
-                <button class="period-btn" id="btnContextualGuide" onclick="TutorialModule.startContextualGuide()" title="Iniciar guia interativo desta tela" style="font-size: 12px; padding: 6px 10px; display: inline-flex; align-items: center; gap: 5px; font-weight: 600; color: var(--accent);">🎓 <span class="hide-mobile-xs">Guia da Tela</span></button>
+                <button class="period-btn" id="btnContextualGuide" onclick="TutorialModule.startContextualGuide()" title="Iniciar guia interativo desta tela" style="font-size: 12px; padding: 6px 10px; display: inline-flex; align-items: center; gap: 5px; font-weight: 600; color: var(--accent);"><span class="hide-mobile-xs">Guia da Tela</span></button>
                 <button class="period-btn" id="btnThemeToggle" onclick="toggleTheme()" title="Alternar para Modo Claro" aria-label="Alternar para Modo Claro" style="font-size: 14px; padding: 6px 10px;">☀️</button>
             </div>
         </div>
@@ -3309,8 +3309,7 @@ body.theme-light .event-tile-date {
 
                     </div>
 
-                    <button class="period-btn active" id="btnToggleChartBubbles" onclick="toggleChartBubbles()" title="Ligar ou desligar balões com o último valor nos gráficos" style="margin-left:8px; border:1px solid var(--border); border-radius:8px; padding:6px 12px;">💬 Balões</button>
-
+    
                 </div>
 
             </div>
@@ -4590,58 +4589,224 @@ body.theme-light .event-tile-date {
             </div>
         </div>
 
+        <!-- ABA 0: LANDING PAGE (/) -->
+        <div id="tabHomeContent" style="display: none;">
+            <style>
+                .lp-wrap { max-width: 1100px; margin: 0 auto; padding: 24px 0 48px; }
+                body.mode-expanded .lp-wrap { max-width: 100%; }
+                body.mode-compact .lp-wrap { max-width: 960px; }
+                .lp-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 9999px; border: 1px solid rgba(16, 185, 129, 0.3); background: rgba(16, 185, 129, 0.08); color: var(--accent-green); font-size: 0.78rem; font-weight: 600; }
+                .lp-badge-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-green); }
+                .lp-hero { text-align: center; padding: 36px 0 28px; }
+                .lp-h1 { font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.12; font-weight: 700; letter-spacing: -0.03em; color: var(--text-main); margin: 18px auto 16px; max-width: 22ch; text-wrap: balance; }
+                .lp-sub { font-size: 1.0625rem; line-height: 1.65; color: var(--text-muted); max-width: 58ch; margin: 0 auto 28px; text-wrap: pretty; }
+                .lp-cta { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 28px; border-radius: 12px; border: none; background: var(--accent-green); color: #06281c; font: inherit; font-size: 1rem; font-weight: 700; cursor: pointer; transition: transform 0.15s ease, filter 0.15s ease; }
+                .lp-cta:hover { transform: translateY(-1px); filter: brightness(1.08); }
+                .lp-proof-line { margin-top: 12px; font-size: 0.8rem; color: var(--text-muted); }
+                .lp-preview { background: var(--card-bg); border: 1px solid var(--border); border-radius: 18px; padding: 22px 24px; margin: 28px auto 0; max-width: 920px; box-shadow: 0 18px 40px -20px rgba(0,0,0,0.45); text-align: left; }
+                .lp-preview-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+                .lp-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 18px; }
+                @media (max-width: 768px) { .lp-kpis { grid-template-columns: repeat(2, 1fr); } }
+                .lp-kpi { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+                .lp-kpi-label { font-size: 0.75rem; color: var(--text-muted); }
+                .lp-kpi-val { font-family: 'JetBrains Mono', monospace; font-size: 1.375rem; font-weight: 700; color: var(--text-main); margin-top: 4px; }
+                .lp-tagline { margin: 44px 0; padding: 36px 24px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); text-align: center; }
+                .lp-tagline p { font-size: clamp(1.25rem, 2.5vw, 1.75rem); font-weight: 600; color: var(--text-main); max-width: 34ch; margin: 0 auto; text-wrap: balance; }
+                .lp-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 44px; }
+                .lp-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 44px; }
+                @media (max-width: 768px) { .lp-grid-2, .lp-grid-3 { grid-template-columns: 1fr; } }
+                .lp-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; }
+                .lp-card h3 { margin: 0 0 8px; font-size: 1.0625rem; font-weight: 600; color: var(--text-main); text-wrap: balance; }
+                .lp-card p { margin: 0; font-size: 0.92rem; line-height: 1.6; color: var(--text-muted); text-wrap: pretty; }
+                .lp-sec-head { margin-bottom: 18px; }
+                .lp-sec-head h2 { margin: 0 0 6px; font-size: 1.5rem; font-weight: 700; color: var(--text-main); letter-spacing: -0.02em; text-wrap: balance; }
+                .lp-sec-head p { margin: 0; font-size: 0.95rem; color: var(--text-muted); text-wrap: pretty; }
+                .lp-faq { display: grid; gap: 12px; margin-bottom: 44px; }
+                .lp-final { text-align: center; padding: 36px 24px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 18px; }
+                .lp-final h2 { margin: 0 0 10px; font-size: 1.75rem; font-weight: 700; color: var(--text-main); text-wrap: balance; }
+                .lp-final p { margin: 0 0 22px; font-size: 0.98rem; color: var(--text-muted); text-wrap: pretty; }
+            </style>
+            <div class="lp-wrap">
+                <section class="lp-hero">
+                    <span class="lp-badge"><span class="lp-badge-dot"></span> Dados oficiais B3 e CVM atualizados às 19h30</span>
+                    <h1 class="lp-h1">Compre ações descontadas sem depender de achismo</h1>
+                    <p class="lp-sub">Compare o P/L atual de cada empresa da B3 com a própria média histórica de 24 meses, filtre por ROE acima de 15% e acompanhe sinais objetivos de entrada e saída.</p>
+                    <button type="button" class="lp-cta" onclick="switchAppTab('detail')">Acessar o Dashboard Gratuito</button>
+                    <div class="lp-proof-line">Cobertura de 99,65% do Ibovespa, além de IFNC, Seguros e Rastreador IFR&lt;30.</div>
+
+                    <div class="lp-preview">
+                        <div class="lp-preview-top">
+                            <div style="display:flex; align-items:center; gap:10px;">
+                                <span style="font-family:'JetBrains Mono',monospace; font-weight:700; padding:4px 10px; border-radius:8px; background:rgba(255,255,255,0.06); color:var(--text-main);">ABEV3</span>
+                                <span style="font-size:0.9rem; color:var(--text-muted);">Ambev S.A. · Exemplo de leitura</span>
+                            </div>
+                            <div style="display:flex; gap:8px; font-family:'JetBrains Mono',monospace; font-size:0.75rem;">
+                                <span style="padding:4px 10px; border-radius:9999px; background:rgba(16,185,129,0.14); color:var(--accent-green);">ROE 18,4%</span>
+                                <span style="padding:4px 10px; border-radius:9999px; background:rgba(245,158,11,0.14); color:var(--accent-orange);">Desconto 27% vs. 24m</span>
+                            </div>
+                        </div>
+                        <div class="lp-kpis">
+                            <div class="lp-kpi"><div class="lp-kpi-label">P/L Atual</div><div class="lp-kpi-val">12,4x</div></div>
+                            <div class="lp-kpi"><div class="lp-kpi-label">P/L Médio (24m)</div><div class="lp-kpi-val">17,0x</div></div>
+                            <div class="lp-kpi"><div class="lp-kpi-label">Gatilho de Entrada</div><div class="lp-kpi-val" style="color:var(--accent-green);">12,7x</div></div>
+                            <div class="lp-kpi"><div class="lp-kpi-label">Alvo de Saída</div><div class="lp-kpi-val" style="color:var(--accent-blue);">21,2x</div></div>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="lp-tagline">
+                    <p>Preço é o que você paga. Múltiplo histórico é o que mostra se está barato de verdade.</p>
+                </div>
+
+                <div class="lp-grid-2">
+                    <div class="lp-card" style="border-color:rgba(239,68,68,0.28);">
+                        <h3>O problema: olhar só a cotação engana</h3>
+                        <p>Uma ação que caiu 30% pode continuar cara se o lucro encolheu junto. Sem o histórico de P/L, P/VP e ROE ajustado por proventos e grupamentos, você compra no escuro.</p>
+                    </div>
+                    <div class="lp-card" style="border-color:rgba(16,185,129,0.28);">
+                        <h3>A solução: contexto fundamentalista em segundos</h3>
+                        <p>Cruzamos os demonstrativos da CVM com as cotações da B3, calculamos os múltiplos diários e destacamos quando uma empresa rentável entra em zona de desconto.</p>
+                    </div>
+                </div>
+
+                <div class="lp-sec-head">
+                    <h2>Decisões mais rápidas com dados auditáveis</h2>
+                    <p>Tudo o que você precisa para analisar a bolsa brasileira em uma única tela.</p>
+                </div>
+                <div class="lp-grid-3">
+                    <div class="lp-card">
+                        <h3>Heatmap de Desconto</h3>
+                        <p><strong style="color:var(--text-main);">Encontre oportunidades em segundos:</strong> visualize empresas com P/L abaixo da própria média histórica e variação negativa no período.</p>
+                    </div>
+                    <div class="lp-card">
+                        <h3>Rastreador IFR&lt;30</h3>
+                        <p><strong style="color:var(--text-main);">Disciplina automatizada:</strong> acompanhe entradas e saídas com contabilidade diária, trava contra grupamentos e histórico completo.</p>
+                    </div>
+                    <div class="lp-card">
+                        <h3>Macro e Ciclos</h3>
+                        <p><strong style="color:var(--text-main);">Leitura completa do ciclo:</strong> compare múltiplos da bolsa com a curva de juros do Tesouro, Selic, Fed e resultado fiscal.</p>
+                    </div>
+                </div>
+
+                <div class="lp-sec-head">
+                    <h2>Como funciona na prática</h2>
+                </div>
+                <div class="lp-grid-3">
+                    <div class="lp-card">
+                        <span style="font-family:'JetBrains Mono',monospace; font-size:0.8rem; font-weight:700; color:var(--accent-green);">01</span>
+                        <h3 style="margin-top:8px;">Filtre pelo Heatmap</h3>
+                        <p>Identifique rapidamente ações com P/L baixo e desconto relevante em relação à média de 24 meses.</p>
+                    </div>
+                    <div class="lp-card">
+                        <span style="font-family:'JetBrains Mono',monospace; font-size:0.8rem; font-weight:700; color:var(--accent-green);">02</span>
+                        <h3 style="margin-top:8px;">Valide a qualidade</h3>
+                        <p>Confirme se o ROE segue acima de 15% e verifique o histórico de lucros, proventos e eventos societários.</p>
+                    </div>
+                    <div class="lp-card">
+                        <span style="font-family:'JetBrains Mono',monospace; font-size:0.8rem; font-weight:700; color:var(--accent-green);">03</span>
+                        <h3 style="margin-top:8px;">Defina entrada e saída</h3>
+                        <p>Use os cenários de valuation e o rastreador IFR para saber exatamente onde comprar e onde realizar lucro.</p>
+                    </div>
+                </div>
+
+                <div class="lp-sec-head">
+                    <h2>Perguntas frequentes</h2>
+                </div>
+                <div class="lp-faq">
+                    <div class="lp-card">
+                        <h3>De onde vêm os dados do dashboard?</h3>
+                        <p>Todas as cotações e eventos societários vêm da B3, os demonstrativos financeiros vêm da CVM e os indicadores macroeconômicos vêm do Banco Central e Tesouro Transparente.</p>
+                    </div>
+                    <div class="lp-card">
+                        <h3>Com que frequência os números são atualizados?</h3>
+                        <p>O pipeline principal roda todos os dias úteis às 19h30 (horário de Brasília), com janelas extras ao longo do dia para a curva de juros e dados macro.</p>
+                    </div>
+                    <div class="lp-card">
+                        <h3>O acesso ao dashboard exige cadastro ou cartão?</h3>
+                        <p>Não. Você pode explorar os múltiplos históricos, índices e a academia interativa gratuitamente, sem cadastro prévio.</p>
+                    </div>
+                </div>
+
+                <div class="lp-final">
+                    <h2>Analise sua próxima ação com dados reais hoje mesmo</h2>
+                    <p>Acesso imediato ao histórico completo de P/L, ROE, Heatmap e Rastreador IFR.</p>
+                    <button type="button" class="lp-cta" onclick="switchAppTab('detail')">Acessar o Dashboard Gratuito</button>
+                </div>
+            </div>
+        </div>
+
         <!-- ABA 7: CICLOS ECONÔMICOS (FED & SELIC NA B3) -->
         <div id="tabCyclesContent" style="display: none;">
             <style>
-                .cycles-wrap { max-width: 1080px; margin: 0 auto; padding: 8px 0 28px; }
-                .cycles-head { margin-bottom: 18px; }
-                .cycles-tag { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 99px; border: 1px solid var(--border); color: var(--text-muted); background: rgba(255,255,255,0.03); }
-                .cycles-title { font-size: 1.55rem; font-weight: 800; margin: 10px 0 4px; color: var(--text-main); letter-spacing: -0.02em; }
-                .cycles-sub { color: var(--text-muted); font-size: 0.95rem; margin: 0; }
-                .cycles-sec-title { font-size: 1.05rem; font-weight: 700; margin: 22px 0 10px; color: var(--text-main); display: flex; align-items: center; gap: 8px; }
-                .cycles-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; margin-bottom: 14px; }
-                .cycles-card p { margin: 0 0 8px; color: var(--text-main); font-size: 0.93rem; line-height: 1.55; }
+                .cycles-wrap { max-width: 100%; width: 100%; margin: 0 auto; padding: 12px 0 36px; }
+                body.mode-expanded .cycles-grid { grid-template-columns: repeat(3, 1fr); }
+                @media (max-width: 1024px) { body.mode-expanded .cycles-grid { grid-template-columns: 1fr 1fr; } }
+                .cycles-head { margin-bottom: 24px; }
+                .cycles-tag { display: inline-flex; align-items: center; gap: 6px; font-size: 0.75rem; font-weight: 600; padding: 5px 12px; border-radius: 9999px; border: 1px solid var(--border); color: var(--text-muted); background: rgba(255,255,255,0.03); letter-spacing: 0.01em; }
+                .cycles-title { font-size: 1.875rem; line-height: 2.25rem; font-weight: 700; margin: 12px 0 6px; color: var(--text-main); letter-spacing: -0.025em; text-wrap: balance; }
+                .cycles-sub { color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin: 0; max-width: 68ch; text-wrap: pretty; }
+                .cycles-sec-title { font-size: 1.125rem; line-height: 1.75rem; font-weight: 600; margin: 28px 0 12px; color: var(--text-main); display: flex; align-items: center; gap: 8px; letter-spacing: -0.01em; text-wrap: balance; }
+                .cycles-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; margin-bottom: 16px; box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.35); transition: border-color 0.2s ease; }
+                .cycles-card:hover { border-color: rgba(255, 255, 255, 0.14); }
+                .cycles-card p { margin: 0 0 10px; color: var(--text-main); font-size: 0.9375rem; line-height: 1.6; text-wrap: pretty; }
                 .cycles-card p:last-child { margin-bottom: 0; }
-                .cycles-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+                .cycles-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
                 @media (max-width: 768px) { .cycles-grid { grid-template-columns: 1fr; } }
-                .cycles-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-                .cycles-tabs button { flex: 1 1 140px; padding: 9px 12px; border: 1px solid var(--border); background: rgba(255,255,255,0.02); color: var(--text-main); border-radius: 9px; cursor: pointer; font: inherit; font-size: 0.88rem; font-weight: 600; transition: all 0.2s ease; }
-                .cycles-tabs button:hover { border-color: var(--accent-blue); }
-                .cycles-tabs button.on { border-color: var(--accent-blue); background: rgba(56, 189, 248, 0.12); color: var(--accent-blue); }
-                .cycles-buy h3 { color: var(--accent-green); margin: 0 0 10px; font-size: 0.98rem; }
-                .cycles-sell h3 { color: var(--accent-red); margin: 0 0 10px; font-size: 0.98rem; }
+                .cycles-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+                .cycles-tabs button { flex: 1 1 140px; padding: 10px 14px; border: 1px solid var(--border); background: rgba(255,255,255,0.02); color: var(--text-main); border-radius: 12px; cursor: pointer; font: inherit; font-size: 0.875rem; font-weight: 600; transition: all 0.2s ease; }
+                .cycles-tabs button:hover { border-color: var(--accent-blue); background: rgba(56, 189, 248, 0.06); }
+                .cycles-tabs button.on { border-color: var(--accent-blue); background: rgba(56, 189, 248, 0.14); color: var(--accent-blue); box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.2); }
+                .cycles-buy h3 { color: var(--accent-green); margin: 0 0 12px; font-size: 1rem; font-weight: 600; }
+                .cycles-sell h3 { color: var(--accent-red); margin: 0 0 12px; font-size: 1rem; font-weight: 600; }
                 .cycles-list { list-style: none; padding: 0; margin: 0; }
-                .cycles-item { margin: 0 0 12px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+                .cycles-item { margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
                 .cycles-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
-                .cycles-item b { display: block; color: var(--text-main); font-size: 0.92rem; }
-                .cycles-item span.m { display: block; color: var(--text-muted); font-size: 0.84rem; margin: 3px 0 6px; line-height: 1.45; }
-                .cycles-chip { display: inline-flex; align-items: center; gap: 4px; font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 700; padding: 3px 9px; margin: 3px 5px 0 0; border-radius: 99px; border: 1px solid var(--border); background: var(--bg); color: var(--text-muted); }
-                .cycles-chip-link { cursor: pointer; color: var(--accent-blue); border-color: rgba(56, 189, 248, 0.45); background: rgba(56, 189, 248, 0.08); transition: all 0.18s ease; text-decoration: none; }
+                .cycles-item b { display: block; color: var(--text-main); font-size: 0.9375rem; font-weight: 600; }
+                .cycles-item span.m { display: block; color: var(--text-muted); font-size: 0.84rem; margin: 4px 0 8px; line-height: 1.5; text-wrap: pretty; }
+                .cycles-chip { display: inline-flex; align-items: center; gap: 4px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; padding: 4px 10px; margin: 3px 5px 0 0; border-radius: 9999px; border: 1px solid var(--border); background: var(--bg); color: var(--text-muted); }
+                .cycles-chip-link { cursor: pointer; color: var(--accent-blue); border-color: rgba(56, 189, 248, 0.4); background: rgba(56, 189, 248, 0.08); transition: all 0.18s ease; text-decoration: none; }
                 .cycles-chip-link:hover { background: var(--accent-blue); color: #090a0f; transform: translateY(-1px); }
-                .cycles-big { font-family: 'JetBrains Mono', monospace; font-size: 1.55rem; font-weight: 800; margin: 6px 0 4px; color: var(--text-main); }
-                .cycles-sel-row { display: flex; gap: 12px; flex-wrap: wrap; margin: 12px 0; }
+                .cycles-big { font-family: 'JetBrains Mono', monospace; font-size: 1.75rem; line-height: 2.1rem; font-weight: 700; margin: 8px 0 6px; color: var(--text-main); letter-spacing: -0.02em; }
+                .cycles-sel-row { display: flex; gap: 14px; flex-wrap: wrap; margin: 14px 0; }
                 .cycles-sel-row label { flex: 1 1 210px; font-size: 0.85rem; color: var(--text-muted); font-weight: 600; }
-                .cycles-sel-row select { width: 100%; margin-top: 5px; padding: 9px 10px; border-radius: 9px; border: 1px solid var(--border); background: var(--bg); color: var(--text-main); font: inherit; }
-                .cycles-note { background: var(--bg); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; font-size: 0.9rem; color: var(--text-main); }
+                .cycles-sel-row select { width: 100%; margin-top: 6px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--bg); color: var(--text-main); font: inherit; }
+                .cycles-note { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; font-size: 0.9rem; line-height: 1.55; color: var(--text-main); }
                 .cycles-warn { border-left: 3px solid var(--accent-orange); font-size: 0.86rem; color: var(--text-muted); }
-                #cyclesChart { width: 100%; height: auto; display: block; margin-bottom: 10px; }
-                .cycles-range { width: 100%; accent-color: var(--accent-blue); cursor: pointer; margin: 6px 0 10px; }
+                #cyclesChart { width: 100%; height: auto; display: block; margin-bottom: 12px; }
+                .cycles-range { width: 100%; accent-color: var(--accent-blue); cursor: pointer; margin: 8px 0 12px; }
             </style>
 
             <div class="cycles-wrap">
-                <div class="cycles-head">
-                    <span class="cycles-tag">Educacional · Não é recomendação</span>
-                    <h2 class="cycles-title">🔄 Ciclo Econômico do Fed e Setores na B3</h2>
-                    <p class="cycles-sub">Como a política monetária dos EUA e a Selic movem a rotação setorial. Clique em qualquer ticker destacado (<span style="color:var(--accent-blue);">↗</span>) para abrir o resumo fundamentalista em <strong>/detalhes</strong>.</p>
+                <div class="cycles-head" style="display:grid; grid-template-columns: 1.4fr 1fr; gap:20px; align-items:end; margin-bottom:28px;">
+                    <div>
+                        <span class="cycles-tag">Educacional · Não é recomendação</span>
+                        <h2 class="cycles-title">Ciclo Econômico do Fed e Setores na B3</h2>
+                        <p class="cycles-sub">Como a política monetária dos EUA e a Selic movem a rotação setorial. Clique em qualquer ticker destacado (<span style="color:var(--accent-blue);">↗</span>) para abrir o resumo fundamentalista em <strong>/detalhes</strong>.</p>
+                    </div>
+                    <div class="cycles-grid" style="gap:12px;">
+                        <div class="cycles-card" style="margin-bottom:0; padding:16px 18px;">
+                            <span class="cycles-tag">Fed · EUA</span>
+                            <p class="cycles-big" id="cyclesFedRateVal" style="margin:8px 0 2px;">3,75% – 4,00%</p>
+                            <p style="color:var(--text-muted); font-size:0.78rem; margin:0;">Fed Funds Rate</p>
+                        </div>
+                        <div class="cycles-card" style="margin-bottom:0; padding:16px 18px;">
+                            <span class="cycles-tag">Selic · Brasil</span>
+                            <p class="cycles-big" id="cyclesSelicRateVal" style="margin:8px 0 2px;">13,75% a.a.</p>
+                            <p style="color:var(--text-muted); font-size:0.78rem; margin:0;" id="cyclesSelicSubText">Sincronizada com Macro</p>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="cycles-sec-title">📖 Como funciona</div>
-                <div class="cycles-card">
-                    <p>O Fed controla a taxa de juros dos EUA (<em>Fed Funds</em>). Juros baixos barateiam o crédito e empurram o capital para ativos de risco; juros altos fazem o contrário. A economia passa por quatro fases, e cada uma favorece setores diferentes (a chamada <strong>rotação setorial</strong>).</p>
-                    <p>Para a B3 o canal principal é: <strong>Fed → dólar e juros globais → fluxo de capital estrangeiro → Ibovespa</strong>. Fed cortando e dólar fraco costumam ajudar emergentes; Fed apertando e dólar forte pressionam.</p>
+                <div class="cycles-card" id="cyclesAiBanner" style="border-color: rgba(56, 189, 248, 0.35); background: rgba(56, 189, 248, 0.05);">
+                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+                        <span class="cycles-tag" style="color:var(--accent-blue); border-color:rgba(56,189,248,0.4);">Diagnóstico Atual do Brasil</span>
+                        <span id="cyclesAiSource" style="font-size:11.5px; color:var(--text-muted);">--</span>
+                    </div>
+                    <div style="font-size:1.125rem; font-weight:600; color:var(--text-main); letter-spacing:-0.01em;" id="cyclesAiTitle">Analisando ciclo atual...</div>
+                    <p id="cyclesAiJust" style="color:var(--text-muted); font-size:0.9rem; margin-top:6px;"></p>
                 </div>
 
-                <div class="cycles-sec-title">📈 Gráfico Interativo do Ciclo</div>
+                <div class="cycles-sec-title">Curva Interativa do Ciclo</div>
                 <div class="cycles-card">
                     <svg id="cyclesChart" viewBox="0 0 800 340" role="img" aria-label="Curva do ciclo econômico com as quatro fases"></svg>
                     <label for="cyclesSlider" style="font-size:0.86rem; color:var(--text-muted); font-weight:600;">Arraste para percorrer o ciclo:</label>
@@ -4652,34 +4817,12 @@ body.theme-light .event-tile-date {
                     <div class="cycles-tabs" id="cyclesPhaseTabs"></div>
                 </div>
 
-                <div class="cycles-card" id="cyclesAiBanner" style="border-color: var(--accent-blue); background: rgba(56, 189, 248, 0.06);">
-                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:6px;">
-                        <span class="cycles-tag" style="color:var(--accent-blue); border-color:rgba(56,189,248,0.45);">🤖 Diagnóstico Atual do Brasil</span>
-                        <span id="cyclesAiSource" style="font-size:11.5px; color:var(--text-muted);">--</span>
-                    </div>
-                    <div style="font-size:1.05rem; font-weight:700; color:var(--text-main);" id="cyclesAiTitle">Analisando ciclo atual...</div>
-                    <p id="cyclesAiJust" style="color:var(--text-muted); font-size:0.88rem; margin-top:4px;"></p>
-                </div>
-
                 <div class="cycles-card" id="cyclesPhaseInfo"></div>
                 <div class="cycles-grid" id="cyclesPhaseLists"></div>
 
-                <div class="cycles-sec-title">⚖️ Selic e Fed juntos</div>
-                <div class="cycles-grid">
-                    <div class="cycles-card" style="margin-bottom:0;">
-                        <span class="cycles-tag">Fed · EUA</span>
-                        <p class="cycles-big" id="cyclesFedRateVal">3,75% – 4,00%</p>
-                        <p style="color:var(--text-muted); font-size:0.86rem;">Taxa básica americana (Fed Funds). Inflação global e atividade ditam o ritmo de cortes ou altas.</p>
-                    </div>
-                    <div class="cycles-card" style="margin-bottom:0;">
-                        <span class="cycles-tag">Selic · Brasil</span>
-                        <p class="cycles-big" id="cyclesSelicRateVal">13,75% a.a.</p>
-                        <p style="color:var(--text-muted); font-size:0.86rem;" id="cyclesSelicSubText">Taxa básica brasileira sincronizada com o painel Macro.</p>
-                    </div>
-                </div>
-
-                <div class="cycles-card" style="margin-top:14px;">
-                    <p>O diferencial entre as duas taxas sustenta o <em>carry trade</em>: investidores tomam dinheiro em dólar barato e aplicam em reais, o que tende a segurar o câmbio. Se o Fed aperta enquanto o BC brasileiro corta, esse diferencial encolhe e o real pode enfraquecer, pressionando a inflação e limitando novos cortes da Selic.</p>
+                <div class="cycles-sec-title">Simulador de Cenários: Fed e Selic</div>
+                <div class="cycles-card">
+                    <p>O diferencial entre as duas taxas sustenta o <strong>carry trade</strong>: investidores tomam dinheiro em dólar barato e aplicam em reais, o que tende a segurar o câmbio. Se o Fed aperta enquanto o BC brasileiro corta, esse diferencial encolhe e o real pode enfraquecer, pressionando a inflação e limitando novos cortes da Selic.</p>
                     <p><strong>Regra prática:</strong> a Selic manda no mercado doméstico (bancos, construtoras, varejo, FIIs, renda fixa). O Fed manda no dólar, no fluxo estrangeiro e nas commodities. Escolha abaixo a direção de cada uma:</p>
                     <div class="cycles-sel-row">
                         <label>Fed (EUA)
@@ -4701,9 +4844,14 @@ body.theme-light .event-tile-date {
                     <div class="cycles-grid" id="cyclesComboLists" style="margin-top:14px;"></div>
                 </div>
 
-                <div class="cycles-sec-title">⚠️ Ressalvas importantes</div>
-                <div class="cycles-card cycles-warn">
-                    <p>O ciclo do Brasil tem lógica própria (Selic, inflação, fiscal, política). O Fed influencia, mas não manda. Os tickers exibidos são exemplos setoriais para estudo fundamentalista na plataforma e não constituem recomendação de compra ou venda.</p>
+                <div class="cycles-sec-title">Como funciona a transmissão para a B3</div>
+                <div class="cycles-card">
+                    <p>O Fed controla a taxa de juros dos EUA (<strong>Fed Funds</strong>). Juros baixos barateiam o crédito e empurram o capital para ativos de risco; juros altos fazem o contrário. A economia passa por quatro fases, e cada uma favorece setores diferentes (a chamada <strong>rotação setorial</strong>).</p>
+                    <p>Para a B3 o canal principal é: <strong>Fed → dólar e juros globais → fluxo de capital estrangeiro → Ibovespa</strong>. Fed cortando e dólar fraco costumam ajudar emergentes; Fed apertando e dólar forte pressionam.</p>
+                </div>
+
+                <div class="cycles-card cycles-warn" style="margin-top:20px;">
+                    <p><strong>Ressalva:</strong> O ciclo do Brasil tem lógica própria (Selic, inflação, fiscal, política). O Fed influencia, mas não manda. Os tickers exibidos são exemplos setoriais para estudo fundamentalista na plataforma e não constituem recomendação de compra ou venda.</p>
                 </div>
             </div>
         </div>
@@ -4925,6 +5073,28 @@ body.theme-light .event-tile-date {
         display: flex;
         flex-direction: column;
         gap: 3px;
+        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .macro-kpi-chip:hover {
+        transform: translateY(-2px);
+        border-color: rgba(56, 189, 248, 0.45);
+        box-shadow: 0 8px 20px -10px rgba(56, 189, 248, 0.28);
+    }
+    body.theme-light .macro-kpi-chip:hover {
+        border-color: rgba(2, 132, 199, 0.45);
+        box-shadow: 0 8px 20px -10px rgba(2, 132, 199, 0.22);
+    }
+    #tabMacroContent .chart-box:not(.fullscreen-card),
+    #tabMacroContent .macro-section-card,
+    #tabMacroContent .macro-panel {
+        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    #tabMacroContent .chart-box:not(.fullscreen-card):hover,
+    #tabMacroContent .macro-section-card:hover,
+    #tabMacroContent .macro-panel:hover {
+        transform: translateY(-2px);
+        border-color: rgba(56, 189, 248, 0.4);
+        box-shadow: 0 12px 28px -14px rgba(56, 189, 248, 0.25);
     }
     body.theme-light .macro-kpi-chip {
         background: #f8fafc;
@@ -8057,24 +8227,6 @@ body.theme-light .event-tile-date {
 
 
 
-        let showChartBubbles = localStorage.getItem('valor_acoes_chart_bubbles_v1') !== 'false';
-
-        function syncChartBubblesBtn() {
-            const btn = document.getElementById('btnToggleChartBubbles');
-            if (!btn) return;
-            btn.classList.toggle('active', showChartBubbles);
-            btn.innerHTML = showChartBubbles ? '💬 Balões: ON' : '💬 Balões: OFF';
-        }
-
-        function toggleChartBubbles() {
-            showChartBubbles = !showChartBubbles;
-            try { localStorage.setItem('valor_acoes_chart_bubbles_v1', showChartBubbles ? 'true' : 'false'); } catch (_) {}
-            syncChartBubblesBtn();
-            Object.values(charts || {}).forEach(ch => { if (ch && typeof ch.update === 'function') ch.update('none'); });
-        }
-
-        document.addEventListener('DOMContentLoaded', syncChartBubblesBtn);
-
         function createOrUpdateChart(chartId, label, dates, values, color, isPercent = false, prefix = '', allowNegative = false, secondaryLine = null, secondaryLabel = null, secondaryColor = '#f59e0b', showBands = false, meanLineColor = null) {
 
             const ctx = document.getElementById(chartId).getContext('2d');
@@ -8106,7 +8258,6 @@ body.theme-light .event-tile-date {
             const lastPointBubblePlugin = {
                 id: 'lastPointBubble_' + chartId,
                 afterDatasetsDraw(chart) {
-                    if (!showChartBubbles) return;
                     const ds = chart.data && chart.data.datasets && chart.data.datasets[0];
                     const meta = chart.getDatasetMeta(0);
                     if (!ds || !meta || !meta.data || !meta.data.length) return;
@@ -9418,6 +9569,7 @@ body.theme-light .event-tile-date {
         }
 
         const TAB_TO_PATH = {
+            home: '/',
             detail: '/detalhes',
             heatmap: '/heatmap',
             events: '/eventos',
@@ -9427,6 +9579,7 @@ body.theme-light .event-tile-date {
             cycles: '/ciclos'
         };
         const PATH_TO_TAB = {
+            '/': 'home',
             '/detalhes': 'detail',
             '/heatmap': 'heatmap',
             '/eventos': 'events',
@@ -9454,6 +9607,7 @@ body.theme-light .event-tile-date {
                     window.history.pushState({ tab }, '', targetPath);
                 }
             }
+            const secHome = document.getElementById('tabHomeContent');
             const btnDetail = document.getElementById('btnTabDetail');
             const btnHeatmap = document.getElementById('btnTabHeatmap');
             const btnEvents = document.getElementById('btnTabEvents');
@@ -9469,6 +9623,7 @@ body.theme-light .event-tile-date {
             const btnCycles = document.getElementById('btnTabCycles');
             const secCycles = document.getElementById('tabCyclesContent');
 
+            if (secHome) secHome.style.display = 'none';
             if (btnDetail) btnDetail.classList.remove('active');
             if (btnHeatmap) btnHeatmap.classList.remove('active');
             if (btnEvents) btnEvents.classList.remove('active');
@@ -9484,7 +9639,9 @@ body.theme-light .event-tile-date {
             if (btnCycles) btnCycles.classList.remove('active');
             if (secCycles) secCycles.style.display = 'none';
 
-            if (tab === 'detail') {
+            if (tab === 'home') {
+                if (secHome) secHome.style.display = 'block';
+            } else if (tab === 'detail') {
                 if (btnDetail) btnDetail.classList.add('active');
                 if (secDetail) secDetail.style.display = 'block';
                 setTimeout(() => {
@@ -9537,9 +9694,10 @@ body.theme-light .event-tile-date {
             currentTicker = ticker;
             const searchInput = document.getElementById('tickerSearch');
             if (searchInput) {
-                const name = DATA[ticker].company_name || '';
+                const name = DATA[ticker].company || DATA[ticker].company_name || '';
                 searchInput.value = name ? `${ticker} - ${name}` : ticker;
             }
+            if (typeof updateHeaderSubtitle === 'function') updateHeaderSubtitle(ticker);
             if (typeof updateDashboard === 'function') updateDashboard();
             switchAppTab('detail');
             window.scrollTo({ top: 0, behavior: 'smooth' });
