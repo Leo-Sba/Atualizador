@@ -64,7 +64,7 @@ async function calcularFechamentos({ db, pool, trades, modo = 'incremental', dat
   const dados = await carregarDadosMercado(pool, { tickers: tickers.length ? tickers : ['BOVA11'], dataInicio });
 
   if (modo === 'reconstruir') {
-    const r = C.reprocessarHistorico({ trades: listaTrades, calendario: dados.calendario, precos: dados.precos, ibov: dados.ibov, proventos: dados.proventos, eventos: dados.eventos, cdi: dados.cdi });
+    const r = C.reprocessarHistorico({ trades: listaTrades, calendario: dados.calendario, precos: dados.precos, ibov: dados.ibov, proventos: dados.proventos, eventos: dados.eventos });
     return { ...r, novos: r.fechamentos, novosLancamentos: r.ledger, gravados: [] };
   }
 
@@ -90,7 +90,6 @@ async function calcularFechamentos({ db, pool, trades, modo = 'incremental', dat
     trades: listaTrades, calendario, precos: dados.precos, ibov: dados.ibov,
     proventos: dados.proventos.filter(p => C.mapearPregao(p.data_ex, calendario) > ultimo),
     eventos: dados.eventos.filter(e => C.mapearPregao(e.data, calendario) > ultimo),
-    cdi: dados.cdi,
     entradasPorDia, proventosRetroativosPorDia
   });
 
@@ -131,7 +130,10 @@ async function gravarFechamentos(db, { novos, novosLancamentos, fechamentos, est
 
   // Lançamentos já existentes precisam ter o mesmo hash (idempotência)
   const ledgerOps = [];
+  const seenLedgerIds = new Set();
   for (const l of novosLancamentos) {
+    if (seenLedgerIds.has(l.id)) continue;
+    seenLedgerIds.add(l.id);
     const ref = db.collection('ledger_ifr').doc(l.id);
     const atual = await ref.get();
     if (atual.exists) {
