@@ -1,22 +1,22 @@
 {
   "config": {
     "capital_inicial": 50000,
-    "caixa_livre": 5840.31,
-    "capital_alocado_atual": 65892.83,
-    "valor_mercado_posicoes": 60673.75,
-    "patrimonio_total": 66514.06,
-    "lucro_realizado_acumulado": 13205.64,
-    "lucro_nao_realizado": -5219.08,
-    "proventos_acumulados": 478.61,
+    "caixa_livre": 11573.71,
+    "capital_alocado_atual": 59287.23,
+    "valor_mercado_posicoes": 61608.12,
+    "patrimonio_total": 73181.83,
+    "lucro_realizado_acumulado": 12261.88,
+    "lucro_nao_realizado": 2320.89,
+    "proventos_acumulados": 528.61,
     "aportes_acumulados": 5000,
-    "rentabilidade_acumulada_pct": 21.727814,
-    "total_trades_encerrados": 16,
-    "trades_vencedores": 15,
-    "trades_perdedores": 1,
-    "taxa_acerto_pct": 93.75,
+    "rentabilidade_acumulada_pct": 33.930543,
+    "total_trades_encerrados": 18,
+    "trades_vencedores": 16,
+    "trades_perdedores": 2,
+    "taxa_acerto_pct": 88.888889,
     "quantidade_ativos_posicionados": 14,
-    "ultimo_fechamento_contabil": "2026-11-18",
-    "ultimo_fechamento_hash": "25111346405bfe9cf4e9563985ba726f2ee6e6631969d57afacb09d96b2020f7",
+    "ultimo_fechamento_contabil": "2026-11-30",
+    "ultimo_fechamento_hash": "05b284b896c3b5088366b1fb85e2a1e4f517529601da91f53ed7b4ddcaf9d50e",
     "ultimo_fechamento_conciliado": true,
     "total_trades_finalizados": 16,
     "total_gains": 15,
@@ -19822,7 +19822,7 @@
       "resultado_realizado_pct": 1.48,
       "data_encerramento_sinal_original": "2026-06-25",
       "preco_saida_original_manual": 22.94,
-      "reprecificado_em": "2026-11-19T13:32:07.159Z"
+      "reprecificado_em": "2026-12-01T01:20:16.814Z"
     },
     "ECOR3_20260320": {
       "id": "ECOR3_20260320",
@@ -19869,7 +19869,7 @@
       "resultado_realizado_pct": 7.47,
       "data_encerramento_sinal_original": "2026-07-10",
       "preco_saida_original_manual": 7.77,
-      "reprecificado_em": "2026-11-19T13:32:07.160Z"
+      "reprecificado_em": "2026-12-01T01:20:16.815Z"
     },
     "SUZB3_20260504": {
       "id": "SUZB3_20260504",
@@ -19907,7 +19907,7 @@
       "resultado_realizado_pct": 22.95,
       "data_encerramento_sinal_original": "2026-11-04",
       "preco_saida_original_manual": 52.35,
-      "reprecificado_em": "2026-11-19T13:32:07.160Z"
+      "reprecificado_em": "2026-12-01T01:20:16.815Z"
     },
     "PGMN3_20260513": {
       "id": "PGMN3_20260513",
@@ -19963,7 +19963,7 @@
       "resultado_realizado_pct": 11.19,
       "data_encerramento_sinal_original": "2026-10-05",
       "preco_saida_original_manual": 4.59,
-      "reprecificado_em": "2026-11-19T13:32:07.160Z"
+      "reprecificado_em": "2026-12-01T01:20:16.815Z"
     },
     "KLBN11_20260515": {
       "id": "KLBN11_20260515",
@@ -20001,7 +20001,7 @@
       "resultado_realizado_pct": 18.69,
       "data_encerramento_sinal_original": "2026-09-02",
       "preco_saida_original_manual": 19.5,
-      "reprecificado_em": "2026-11-19T13:32:07.160Z"
+      "reprecificado_em": "2026-12-01T01:20:16.815Z"
     },
     "KLBN4_20260518": {
       "id": "KLBN4_20260518",
@@ -20024,10 +20024,10 @@
       "quantidade_total": 1006,
       "capital_total_alocado": 3299.68,
       "preco_medio_atual": 3.28,
-      "preco_fechamento_atual": 3.41,
-      "valor_mercado_atual": 3430.46,
-      "resultado_nao_realizado_rs": 130.78,
-      "resultado_nao_realizado_pct": 3.96,
+      "preco_fechamento_atual": 3.37,
+      "valor_mercado_atual": 3390.22,
+      "resultado_nao_realizado_rs": 90.54,
+      "resultado_nao_realizado_pct": 2.74,
       "stop_geral_preco": 1.64,
       "alvo_saida_desc": "IFR > 70",
       "preco_gatilho_alvo": null,
@@ -20037,14 +20037,14 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.161Z"
+      "reprecificado_em": "2026-12-01T01:20:16.815Z"
     },
     "RADL3_20260519": {
       "id": "RADL3_20260519",
       "ticker": "RADL3",
       "empresa": "RAIADROGASIL",
       "setor": "Saúde",
-      "status": "ABERTO",
+      "status": "FINALIZADO_GAIN",
       "etapa_atual": 2,
       "entradas": [
         {
@@ -20069,20 +20069,22 @@
       "quantidade_total": 388,
       "capital_total_alocado": 6597.44,
       "preco_medio_atual": 17,
-      "preco_fechamento_atual": 14.03,
-      "valor_mercado_atual": 5443.64,
-      "resultado_nao_realizado_rs": -1153.8,
-      "resultado_nao_realizado_pct": -17.49,
+      "preco_fechamento_atual": 17.46,
+      "valor_mercado_atual": 6774.48,
+      "resultado_nao_realizado_rs": 0,
+      "resultado_nao_realizado_pct": 0,
       "stop_geral_preco": 8.5,
       "alvo_saida_desc": "IFR >= 50 e Preço > PM",
       "preco_gatilho_alvo": null,
       "data_abertura": "2026-05-19",
-      "data_encerramento": null,
-      "motivo_encerramento": null,
-      "preco_saida": null,
-      "resultado_realizado_rs": null,
-      "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.161Z"
+      "data_encerramento": "2026-11-26",
+      "motivo_encerramento": "GAIN_IFR50_PM",
+      "preco_saida": 17.46,
+      "resultado_realizado_rs": 177.04,
+      "resultado_realizado_pct": 2.68,
+      "data_encerramento_sinal_original": "2026-11-26",
+      "preco_saida_original_manual": 17.46,
+      "reprecificado_em": "2026-12-01T01:20:16.815Z"
     },
     "KEPL3_20260601": {
       "id": "KEPL3_20260601",
@@ -20129,7 +20131,7 @@
       "resultado_realizado_pct": 4.1,
       "data_encerramento_sinal_original": "2026-08-25",
       "preco_saida_original_manual": 6.4,
-      "reprecificado_em": "2026-11-19T13:32:07.161Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "SLCE3_20260603": {
       "id": "SLCE3_20260603",
@@ -20176,7 +20178,7 @@
       "resultado_realizado_pct": 1.71,
       "data_encerramento_sinal_original": "2026-08-19",
       "preco_saida_original_manual": 14.33,
-      "reprecificado_em": "2026-11-19T13:32:07.161Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "CVCB3_20260611": {
       "id": "CVCB3_20260611",
@@ -20223,7 +20225,7 @@
       "resultado_realizado_pct": 21.21,
       "data_encerramento_sinal_original": "2026-08-03",
       "preco_saida_original_manual": 1.44,
-      "reprecificado_em": "2026-11-19T13:32:07.161Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "MGLU3_20260617": {
       "id": "MGLU3_20260617",
@@ -20270,7 +20272,7 @@
       "resultado_realizado_pct": 14.85,
       "data_encerramento_sinal_original": "2026-08-03",
       "preco_saida_original_manual": 5.16,
-      "reprecificado_em": "2026-11-19T13:32:07.161Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "RAIL3_20260617": {
       "id": "RAIL3_20260617",
@@ -20308,7 +20310,7 @@
       "resultado_realizado_pct": 35.58,
       "data_encerramento_sinal_original": "2026-10-02",
       "preco_saida_original_manual": 16.88,
-      "reprecificado_em": "2026-11-19T13:32:07.161Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "ANIM3_20260715": {
       "id": "ANIM3_20260715",
@@ -20346,7 +20348,7 @@
       "resultado_realizado_pct": 101.55,
       "data_encerramento_sinal_original": "2026-10-05",
       "preco_saida_original_manual": 3.89,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "POMO4_20260805": {
       "id": "POMO4_20260805",
@@ -20393,7 +20395,7 @@
       "resultado_realizado_pct": 6.19,
       "data_encerramento_sinal_original": "2026-10-05",
       "preco_saida_original_manual": 4.68,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "SAPR11_20260811": {
       "id": "SAPR11_20260811",
@@ -20431,7 +20433,7 @@
       "resultado_realizado_pct": 33.03,
       "data_encerramento_sinal_original": "2026-10-07",
       "preco_saida_original_manual": 41.97,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "SAPR4_20260811": {
       "id": "SAPR4_20260811",
@@ -20469,7 +20471,7 @@
       "resultado_realizado_pct": 28.64,
       "data_encerramento_sinal_original": "2026-10-07",
       "preco_saida_original_manual": 8.04,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "VIVT3_20260813": {
       "id": "VIVT3_20260813",
@@ -20492,10 +20494,10 @@
       "quantidade_total": 112,
       "capital_total_alocado": 3292.8,
       "preco_medio_atual": 29.4,
-      "preco_fechamento_atual": 35.56,
-      "valor_mercado_atual": 3982.72,
-      "resultado_nao_realizado_rs": 689.92,
-      "resultado_nao_realizado_pct": 20.95,
+      "preco_fechamento_atual": 35.39,
+      "valor_mercado_atual": 3963.68,
+      "resultado_nao_realizado_rs": 670.88,
+      "resultado_nao_realizado_pct": 20.37,
       "stop_geral_preco": 14.7,
       "alvo_saida_desc": "IFR > 70",
       "preco_gatilho_alvo": null,
@@ -20505,7 +20507,7 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "BBDC4_20260819": {
       "id": "BBDC4_20260819",
@@ -20543,7 +20545,7 @@
       "resultado_realizado_pct": 36.33,
       "data_encerramento_sinal_original": "2026-10-05",
       "preco_saida_original_manual": 21.84,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "BEEF3_20261023": {
       "id": "BEEF3_20261023",
@@ -20599,7 +20601,7 @@
       "resultado_realizado_pct": -7.83,
       "data_encerramento_sinal_original": "2026-11-11",
       "preco_saida_original_manual": 3.01,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.816Z"
     },
     "MDIA3_20261023": {
       "id": "MDIA3_20261023",
@@ -20631,10 +20633,10 @@
       "quantidade_total": 374,
       "capital_total_alocado": 6585.58,
       "preco_medio_atual": 17.61,
-      "preco_fechamento_atual": 16.64,
-      "valor_mercado_atual": 6223.36,
-      "resultado_nao_realizado_rs": -362.22,
-      "resultado_nao_realizado_pct": -5.5,
+      "preco_fechamento_atual": 16.22,
+      "valor_mercado_atual": 6066.28,
+      "resultado_nao_realizado_rs": -519.3,
+      "resultado_nao_realizado_pct": -7.89,
       "stop_geral_preco": 8.8,
       "alvo_saida_desc": "IFR >= 50 e Preço > PM",
       "preco_gatilho_alvo": null,
@@ -20644,14 +20646,14 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     },
     "PLPL3_20261023": {
       "id": "PLPL3_20261023",
       "ticker": "PLPL3",
       "empresa": "PLANOEPLANO",
       "setor": "Construção",
-      "status": "ABERTO",
+      "status": "FINALIZADO_GAIN",
       "etapa_atual": 3,
       "entradas": [
         {
@@ -20685,20 +20687,22 @@
       "quantidade_total": 1741,
       "capital_total_alocado": 9895.44,
       "preco_medio_atual": 5.68,
-      "preco_fechamento_atual": 4.28,
-      "valor_mercado_atual": 7451.48,
-      "resultado_nao_realizado_rs": -2443.96,
-      "resultado_nao_realizado_pct": -24.7,
+      "preco_fechamento_atual": 5.04,
+      "valor_mercado_atual": 8774.64,
+      "resultado_nao_realizado_rs": 0,
+      "resultado_nao_realizado_pct": 0,
       "stop_geral_preco": 2.84,
-      "alvo_saida_desc": "+10% da E3 (R$ 4,99)",
+      "alvo_saida_desc": "+10% da E3 (R$ 4.99)",
       "preco_gatilho_alvo": 4.99,
       "data_abertura": "2026-10-23",
-      "data_encerramento": null,
-      "motivo_encerramento": null,
-      "preco_saida": null,
-      "resultado_realizado_rs": null,
-      "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "data_encerramento": "2026-11-27",
+      "motivo_encerramento": "GAIN_E3_10PCT",
+      "preco_saida": 5.04,
+      "resultado_realizado_rs": -1120.8,
+      "resultado_realizado_pct": -11.33,
+      "data_encerramento_sinal_original": "2026-11-27",
+      "preco_saida_original_manual": 5.04,
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     },
     "VULC3_20261023": {
       "id": "VULC3_20261023",
@@ -20730,10 +20734,10 @@
       "quantidade_total": 468,
       "capital_total_alocado": 6583.72,
       "preco_medio_atual": 14.07,
-      "preco_fechamento_atual": 11.21,
-      "valor_mercado_atual": 5246.28,
-      "resultado_nao_realizado_rs": -1337.44,
-      "resultado_nao_realizado_pct": -20.31,
+      "preco_fechamento_atual": 11.42,
+      "valor_mercado_atual": 5344.56,
+      "resultado_nao_realizado_rs": -1239.16,
+      "resultado_nao_realizado_pct": -18.82,
       "stop_geral_preco": 7.03,
       "alvo_saida_desc": "IFR >= 50 e Preço > PM",
       "preco_gatilho_alvo": null,
@@ -20743,7 +20747,7 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     },
     "CEAB3_20261026": {
       "id": "CEAB3_20261026",
@@ -20766,10 +20770,10 @@
       "quantidade_total": 453,
       "capital_total_alocado": 3293.31,
       "preco_medio_atual": 7.27,
-      "preco_fechamento_atual": 7.88,
-      "valor_mercado_atual": 3569.64,
-      "resultado_nao_realizado_rs": 276.33,
-      "resultado_nao_realizado_pct": 8.39,
+      "preco_fechamento_atual": 9.17,
+      "valor_mercado_atual": 4154.01,
+      "resultado_nao_realizado_rs": 860.7,
+      "resultado_nao_realizado_pct": 26.13,
       "stop_geral_preco": 3.64,
       "alvo_saida_desc": "IFR > 70",
       "preco_gatilho_alvo": null,
@@ -20779,7 +20783,7 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     },
     "GGPS3_20261026": {
       "id": "GGPS3_20261026",
@@ -20802,10 +20806,10 @@
       "quantidade_total": 273,
       "capital_total_alocado": 3289.65,
       "preco_medio_atual": 12.05,
-      "preco_fechamento_atual": 10.58,
-      "valor_mercado_atual": 2888.34,
-      "resultado_nao_realizado_rs": -401.31,
-      "resultado_nao_realizado_pct": -12.2,
+      "preco_fechamento_atual": 12.27,
+      "valor_mercado_atual": 3349.71,
+      "resultado_nao_realizado_rs": 60.06,
+      "resultado_nao_realizado_pct": 1.83,
       "stop_geral_preco": 6.03,
       "alvo_saida_desc": "IFR > 70",
       "preco_gatilho_alvo": null,
@@ -20815,7 +20819,7 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     },
     "RANI3_20261026": {
       "id": "RANI3_20261026",
@@ -20838,10 +20842,10 @@
       "quantidade_total": 447,
       "capital_total_alocado": 3298.86,
       "preco_medio_atual": 7.38,
-      "preco_fechamento_atual": 8.07,
-      "valor_mercado_atual": 3607.29,
-      "resultado_nao_realizado_rs": 308.43,
-      "resultado_nao_realizado_pct": 9.35,
+      "preco_fechamento_atual": 8.11,
+      "valor_mercado_atual": 3625.17,
+      "resultado_nao_realizado_rs": 326.31,
+      "resultado_nao_realizado_pct": 9.89,
       "stop_geral_preco": 3.69,
       "alvo_saida_desc": "IFR > 70",
       "preco_gatilho_alvo": null,
@@ -20851,7 +20855,7 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     },
     "SBFG3_20261026": {
       "id": "SBFG3_20261026",
@@ -20883,10 +20887,10 @@
       "quantidade_total": 1260,
       "capital_total_alocado": 6590.55,
       "preco_medio_atual": 5.23,
-      "preco_fechamento_atual": 4.12,
-      "valor_mercado_atual": 5191.2,
-      "resultado_nao_realizado_rs": -1399.35,
-      "resultado_nao_realizado_pct": -21.23,
+      "preco_fechamento_atual": 5.1,
+      "valor_mercado_atual": 6426,
+      "resultado_nao_realizado_rs": -164.55,
+      "resultado_nao_realizado_pct": -2.5,
       "stop_geral_preco": 2.62,
       "alvo_saida_desc": "IFR >= 50 e Preço > PM",
       "preco_gatilho_alvo": null,
@@ -20896,7 +20900,7 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     },
     "TTEN3_20261026": {
       "id": "TTEN3_20261026",
@@ -20919,10 +20923,10 @@
       "quantidade_total": 302,
       "capital_total_alocado": 3291.8,
       "preco_medio_atual": 10.9,
-      "preco_fechamento_atual": 11.85,
-      "valor_mercado_atual": 3578.7,
-      "resultado_nao_realizado_rs": 286.9,
-      "resultado_nao_realizado_pct": 8.72,
+      "preco_fechamento_atual": 11.78,
+      "valor_mercado_atual": 3557.56,
+      "resultado_nao_realizado_rs": 265.76,
+      "resultado_nao_realizado_pct": 8.07,
       "stop_geral_preco": 5.45,
       "alvo_saida_desc": "IFR > 70",
       "preco_gatilho_alvo": null,
@@ -20932,7 +20936,7 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.162Z"
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     },
     "VIVA3_20261026": {
       "id": "VIVA3_20261026",
@@ -20940,7 +20944,7 @@
       "empresa": "VIVARA S.A.",
       "setor": "Outros",
       "status": "ABERTO",
-      "etapa_atual": 1,
+      "etapa_atual": 2,
       "entradas": [
         {
           "nivel": 1,
@@ -20950,17 +20954,26 @@
           "aporte_real": 3281.04,
           "data_sinal_original": "2026-10-26",
           "preco_original_manual": 19.53
+        },
+        {
+          "nivel": 2,
+          "data": "2026-11-26",
+          "preco": 16.54,
+          "quantidade": 199,
+          "aporte_real": 3291.46,
+          "data_sinal_original": "2026-11-26",
+          "preco_original_manual": 16.54
         }
       ],
-      "quantidade_total": 168,
-      "capital_total_alocado": 3281.04,
-      "preco_medio_atual": 19.53,
-      "preco_fechamento_atual": 16.55,
-      "valor_mercado_atual": 2780.4,
-      "resultado_nao_realizado_rs": -500.64,
-      "resultado_nao_realizado_pct": -15.26,
-      "stop_geral_preco": 9.77,
-      "alvo_saida_desc": "IFR > 70",
+      "quantidade_total": 367,
+      "capital_total_alocado": 6572.5,
+      "preco_medio_atual": 17.91,
+      "preco_fechamento_atual": 17.79,
+      "valor_mercado_atual": 6528.93,
+      "resultado_nao_realizado_rs": -43.57,
+      "resultado_nao_realizado_pct": -0.66,
+      "stop_geral_preco": 8.95,
+      "alvo_saida_desc": "IFR >= 50 e Preço > PM",
       "preco_gatilho_alvo": null,
       "data_abertura": "2026-10-26",
       "data_encerramento": null,
@@ -20968,7 +20981,7 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.163Z"
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     },
     "VLID3_20261026": {
       "id": "VLID3_20261026",
@@ -20991,10 +21004,10 @@
       "quantidade_total": 216,
       "capital_total_alocado": 3294,
       "preco_medio_atual": 15.25,
-      "preco_fechamento_atual": 14.88,
-      "valor_mercado_atual": 3214.08,
-      "resultado_nao_realizado_rs": -79.92,
-      "resultado_nao_realizado_pct": -2.43,
+      "preco_fechamento_atual": 16.45,
+      "valor_mercado_atual": 3553.2,
+      "resultado_nao_realizado_rs": 259.2,
+      "resultado_nao_realizado_pct": 7.87,
       "stop_geral_preco": 7.63,
       "alvo_saida_desc": "IFR > 70",
       "preco_gatilho_alvo": null,
@@ -21004,7 +21017,7 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.163Z"
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     },
     "BEEF3_20261111": {
       "id": "BEEF3_20261111",
@@ -21027,10 +21040,10 @@
       "quantidade_total": 1096,
       "capital_total_alocado": 3298.96,
       "preco_medio_atual": 3.01,
-      "preco_fechamento_atual": 3.71,
-      "valor_mercado_atual": 4066.16,
-      "resultado_nao_realizado_rs": 767.2,
-      "resultado_nao_realizado_pct": 23.26,
+      "preco_fechamento_atual": 4.03,
+      "valor_mercado_atual": 4416.88,
+      "resultado_nao_realizado_rs": 1117.92,
+      "resultado_nao_realizado_pct": 33.89,
       "stop_geral_preco": 1.51,
       "alvo_saida_desc": "IFR > 70",
       "preco_gatilho_alvo": null,
@@ -21040,7 +21053,79 @@
       "preco_saida": null,
       "resultado_realizado_rs": null,
       "resultado_realizado_pct": null,
-      "reprecificado_em": "2026-11-19T13:32:07.163Z"
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
+    },
+    "VVEO3_20261126": {
+      "id": "VVEO3_20261126",
+      "ticker": "VVEO3",
+      "empresa": "VIVEO",
+      "setor": "Saúde",
+      "status": "ABERTO",
+      "etapa_atual": 1,
+      "entradas": [
+        {
+          "nivel": 1,
+          "data": "2026-11-26",
+          "preco": 0.49,
+          "quantidade": 6734,
+          "aporte_real": 3299.66,
+          "data_sinal_original": "2026-11-26",
+          "preco_original_manual": 0.49
+        }
+      ],
+      "quantidade_total": 6734,
+      "capital_total_alocado": 3299.66,
+      "preco_medio_atual": 0.49,
+      "preco_fechamento_atual": 0.6,
+      "valor_mercado_atual": 4040.4,
+      "resultado_nao_realizado_rs": 740.74,
+      "resultado_nao_realizado_pct": 22.45,
+      "stop_geral_preco": 0.25,
+      "alvo_saida_desc": "IFR > 70",
+      "preco_gatilho_alvo": null,
+      "data_abertura": "2026-11-26",
+      "data_encerramento": null,
+      "motivo_encerramento": null,
+      "preco_saida": null,
+      "resultado_realizado_rs": null,
+      "resultado_realizado_pct": null,
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
+    },
+    "PLPL3_20261127": {
+      "id": "PLPL3_20261127",
+      "ticker": "PLPL3",
+      "empresa": "PLANOEPLANO",
+      "setor": "Construção",
+      "status": "ABERTO",
+      "etapa_atual": 1,
+      "entradas": [
+        {
+          "nivel": 1,
+          "data": "2026-11-27",
+          "preco": 5.04,
+          "quantidade": 654,
+          "aporte_real": 3296.16,
+          "data_sinal_original": "2026-11-27",
+          "preco_original_manual": 5.04
+        }
+      ],
+      "quantidade_total": 654,
+      "capital_total_alocado": 3296.16,
+      "preco_medio_atual": 5.04,
+      "preco_fechamento_atual": 4.88,
+      "valor_mercado_atual": 3191.52,
+      "resultado_nao_realizado_rs": -104.64,
+      "resultado_nao_realizado_pct": -3.17,
+      "stop_geral_preco": 2.52,
+      "alvo_saida_desc": "IFR > 70",
+      "preco_gatilho_alvo": null,
+      "data_abertura": "2026-11-27",
+      "data_encerramento": null,
+      "motivo_encerramento": null,
+      "preco_saida": null,
+      "resultado_realizado_rs": null,
+      "resultado_realizado_pct": null,
+      "reprecificado_em": "2026-12-01T01:20:16.817Z"
     }
   },
   "fechamentos_resumo": [
@@ -28833,22 +28918,22 @@
     },
     {
       "d": "2026-11-17",
-      "nav": 67473.42,
-      "caixa": 5837.64,
+      "nav": 67512.2,
+      "caixa": 5876.42,
       "vm": 61635.78,
       "custo": 65892.83,
       "real": 13205.64,
       "nreal": -4257.05,
-      "prov": 478.61,
+      "prov": 517.39,
       "cdi": 3046.22,
       "apt": 5000,
-      "res_dia": 259.81,
-      "cota": 1.23483545,
-      "r_dia": 0.386544,
-      "r_acum": 23.483545,
-      "r_anual": 27.613537,
+      "res_dia": 298.59,
+      "cota": 1.23554517,
+      "r_dia": 0.444241,
+      "r_acum": 23.554517,
+      "r_anual": 27.698325,
       "ibov_acum": 5.779281,
-      "dd": -7.408089,
+      "dd": -7.354872,
       "ok": true,
       "res": 0,
       "ev": [
@@ -28867,6 +28952,15 @@
           "id": "VLID3_20261026",
           "n": null,
           "q": 216,
+          "p": 0.179557,
+          "v": 38.78
+        },
+        {
+          "t": "PROVENTO",
+          "tk": "VLID3",
+          "id": "VLID3_20261026",
+          "n": null,
+          "q": 216,
           "p": 0.18,
           "v": 38.88
         }
@@ -28874,22 +28968,22 @@
     },
     {
       "d": "2026-11-18",
-      "nav": 66514.06,
-      "caixa": 5840.31,
+      "nav": 66552.86,
+      "caixa": 5879.11,
       "vm": 60673.75,
       "custo": 65892.83,
       "real": 13205.64,
       "nreal": -5219.08,
-      "prov": 478.61,
-      "cdi": 3048.89,
+      "prov": 517.39,
+      "cdi": 3048.91,
       "apt": 5000,
-      "res_dia": -959.36,
-      "cota": 1.21727814,
-      "r_dia": -1.421834,
-      "r_acum": 21.727814,
-      "r_anual": 25.388233,
+      "res_dia": -959.34,
+      "cota": 1.21798822,
+      "r_dia": -1.420988,
+      "r_acum": 21.798822,
+      "r_anual": 25.472402,
       "ibov_acum": 4.359688,
-      "dd": -8.724592,
+      "dd": -8.671348,
       "ok": true,
       "res": 0,
       "ev": [
@@ -28900,90 +28994,337 @@
           "n": null,
           "q": 0,
           "p": 0,
-          "v": 2.67
+          "v": 2.69
+        }
+      ]
+    },
+    {
+      "d": "2026-11-19",
+      "nav": 65514.45,
+      "caixa": 5881.8,
+      "vm": 59632.65,
+      "custo": 65892.83,
+      "real": 13205.64,
+      "nreal": -6260.18,
+      "prov": 517.39,
+      "cdi": 3051.6,
+      "apt": 5000,
+      "res_dia": -1038.41,
+      "cota": 1.19898421,
+      "r_dia": -1.560279,
+      "r_acum": 19.898421,
+      "r_anual": 23.105439,
+      "ibov_acum": 3.635877,
+      "dd": -10.096329,
+      "ok": true,
+      "res": 0,
+      "ev": [
+        {
+          "t": "RENDIMENTO_CDI",
+          "tk": null,
+          "id": null,
+          "n": null,
+          "q": 0,
+          "p": 0,
+          "v": 2.69
+        }
+      ]
+    },
+    {
+      "d": "2026-11-23",
+      "nav": 65279.24,
+      "caixa": 5895.71,
+      "vm": 59383.53,
+      "custo": 65892.83,
+      "real": 13205.64,
+      "nreal": -6509.3,
+      "prov": 528.61,
+      "cdi": 3054.29,
+      "apt": 5000,
+      "res_dia": -235.21,
+      "cota": 1.19467962,
+      "r_dia": -0.35902,
+      "r_acum": 19.467962,
+      "r_anual": 22.486333,
+      "ibov_acum": 2.651692,
+      "dd": -10.419101,
+      "ok": true,
+      "res": 0,
+      "ev": [
+        {
+          "t": "RENDIMENTO_CDI",
+          "tk": null,
+          "id": null,
+          "n": null,
+          "q": 0,
+          "p": 0,
+          "v": 2.69
+        },
+        {
+          "t": "PROVENTO",
+          "tk": "MDIA3",
+          "id": "MDIA3_20261023",
+          "n": null,
+          "q": 374,
+          "p": 0.03,
+          "v": 11.22
+        }
+      ]
+    },
+    {
+      "d": "2026-11-24",
+      "nav": 64708.77,
+      "caixa": 5898.4,
+      "vm": 58810.37,
+      "custo": 65892.83,
+      "real": 13205.64,
+      "nreal": -7082.46,
+      "prov": 528.61,
+      "cdi": 3056.98,
+      "apt": 5000,
+      "res_dia": -570.47,
+      "cota": 1.18423941,
+      "r_dia": -0.873892,
+      "r_acum": 18.423941,
+      "r_anual": 21.161256,
+      "ibov_acum": 2.211924,
+      "dd": -11.201942,
+      "ok": true,
+      "res": 0,
+      "ev": [
+        {
+          "t": "RENDIMENTO_CDI",
+          "tk": null,
+          "id": null,
+          "n": null,
+          "q": 0,
+          "p": 0,
+          "v": 2.69
+        }
+      ]
+    },
+    {
+      "d": "2026-11-25",
+      "nav": 66220.26,
+      "caixa": 5901.1,
+      "vm": 60319.16,
+      "custo": 65892.83,
+      "real": 13205.64,
+      "nreal": -5573.67,
+      "prov": 528.61,
+      "cdi": 3059.68,
+      "apt": 5000,
+      "res_dia": 1511.49,
+      "cota": 1.21190129,
+      "r_dia": 2.335835,
+      "r_acum": 21.190129,
+      "r_anual": 24.257249,
+      "ibov_acum": 3.828353,
+      "dd": -9.127765,
+      "ok": true,
+      "res": 0,
+      "ev": [
+        {
+          "t": "RENDIMENTO_CDI",
+          "tk": null,
+          "id": null,
+          "n": null,
+          "q": 0,
+          "p": 0,
+          "v": 2.7
+        }
+      ]
+    },
+    {
+      "d": "2026-11-26",
+      "nav": 70496,
+      "caixa": 6087.16,
+      "vm": 64408.84,
+      "custo": 65886.51,
+      "real": 13382.68,
+      "nreal": -1477.67,
+      "prov": 528.61,
+      "cdi": 3062.38,
+      "apt": 5000,
+      "res_dia": 4275.74,
+      "cota": 1.29015188,
+      "r_dia": 6.456845,
+      "r_acum": 29.015188,
+      "r_anual": 33.189793,
+      "ibov_acum": 10.129003,
+      "dd": -3.260286,
+      "ok": true,
+      "res": 0,
+      "ev": [
+        {
+          "t": "RENDIMENTO_CDI",
+          "tk": null,
+          "id": null,
+          "n": null,
+          "q": 0,
+          "p": 0,
+          "v": 2.7
+        },
+        {
+          "t": "VENDA",
+          "tk": "RADL3",
+          "id": "RADL3_20260519",
+          "n": null,
+          "q": 388,
+          "p": 17.46,
+          "v": 6774.48,
+          "rl": 177.04,
+          "rp": 2.683465,
+          "cl": "GAIN",
+          "m": "GAIN_IFR50_PM"
+        },
+        {
+          "t": "COMPRA",
+          "tk": "VIVA3",
+          "id": "VIVA3_20261026",
+          "n": 2,
+          "q": 199,
+          "p": 16.54,
+          "v": -3291.46
+        },
+        {
+          "t": "COMPRA",
+          "tk": "VVEO3",
+          "id": "VVEO3_20261126",
+          "n": 1,
+          "q": 6734,
+          "p": 0.49,
+          "v": -3299.66
+        }
+      ]
+    },
+    {
+      "d": "2026-11-27",
+      "nav": 72452.33,
+      "caixa": 11568.42,
+      "vm": 60883.91,
+      "custo": 59287.23,
+      "real": 12261.88,
+      "nreal": 1596.68,
+      "prov": 528.61,
+      "cdi": 3065.16,
+      "apt": 5000,
+      "res_dia": 1956.33,
+      "cota": 1.32595481,
+      "r_dia": 2.775094,
+      "r_acum": 32.595481,
+      "r_anual": 37.161482,
+      "ibov_acum": 9.987604,
+      "dd": -0.575668,
+      "ok": true,
+      "res": 0,
+      "ev": [
+        {
+          "t": "RENDIMENTO_CDI",
+          "tk": null,
+          "id": null,
+          "n": null,
+          "q": 0,
+          "p": 0,
+          "v": 2.78
+        },
+        {
+          "t": "VENDA",
+          "tk": "PLPL3",
+          "id": "PLPL3_20261023",
+          "n": null,
+          "q": 1741,
+          "p": 5.04,
+          "v": 8774.64,
+          "rl": -1120.8,
+          "rp": -11.326429,
+          "cl": "LOSS",
+          "m": "GAIN_E3_10PCT"
+        },
+        {
+          "t": "COMPRA",
+          "tk": "PLPL3",
+          "id": "PLPL3_20261127",
+          "n": 1,
+          "q": 654,
+          "p": 5.04,
+          "v": -3296.16
+        }
+      ]
+    },
+    {
+      "d": "2026-11-30",
+      "nav": 73181.83,
+      "caixa": 11573.71,
+      "vm": 61608.12,
+      "custo": 59287.23,
+      "real": 12261.88,
+      "nreal": 2320.89,
+      "prov": 528.61,
+      "cdi": 3070.45,
+      "apt": 5000,
+      "res_dia": 729.5,
+      "cota": 1.33930543,
+      "r_dia": 1.006868,
+      "r_acum": 33.930543,
+      "r_anual": 38.508492,
+      "ibov_acum": 11.093398,
+      "dd": 0,
+      "ok": true,
+      "res": 0,
+      "ev": [
+        {
+          "t": "RENDIMENTO_CDI",
+          "tk": null,
+          "id": null,
+          "n": null,
+          "q": 0,
+          "p": 0,
+          "v": 5.29
         }
       ]
     }
   ],
   "ultimo_fechamento": {
-    "data": "2026-11-18",
+    "data": "2026-11-30",
     "patrimonio": {
-      "nav": 66514.06,
+      "nav": 73181.83,
       "nav_inicial": 50000,
-      "variacao_total": 16514.06,
+      "variacao_total": 23181.83,
       "variacao_por_aportes": 5000,
-      "variacao_por_resultado": 11514.06,
-      "nav_anterior": 67473.42,
-      "variacao_dia": -959.36
+      "variacao_por_resultado": 18181.83,
+      "nav_anterior": 72452.33,
+      "variacao_dia": 729.5
     },
     "caixa": {
-      "saldo": 5840.31,
-      "livre": 5840.31,
+      "saldo": 11573.71,
+      "livre": 11573.71,
       "comprometido": 0,
       "a_receber_vendas": 0,
       "a_receber_proventos": 0,
-      "entradas_dia": 2.67,
+      "entradas_dia": 5.29,
       "saidas_dia": 0,
-      "entradas_possiveis": 1,
+      "entradas_possiveis": 3,
       "nota": "Liquidação imediata (D+0): vendas e proventos entram no caixa no próprio dia."
     },
     "investido": {
-      "valor_mercado": 60673.75,
-      "custo_aquisicao": 65892.83,
-      "pct_investido": 91.219435,
+      "valor_mercado": 61608.12,
+      "custo_aquisicao": 59287.23,
+      "pct_investido": 84.184995,
       "n_posicoes": 14,
       "posicoes": [
         {
-          "ticker": "PLPL3",
-          "trade_id": "PLPL3_20261023",
-          "quantidade": 1741,
-          "preco_medio": 5.683768,
-          "custo": 9895.44,
-          "preco": 4.28,
-          "valor_mercado": 7451.48,
-          "nao_realizado": -2443.96,
-          "nao_realizado_pct": -24.697841,
+          "ticker": "VIVA3",
+          "trade_id": "VIVA3_20261026",
+          "quantidade": 367,
+          "preco_medio": 17.908719,
+          "custo": 6572.5,
+          "preco": 17.790001,
+          "valor_mercado": 6528.93,
+          "nao_realizado": -43.57,
+          "nao_realizado_pct": -0.662914,
           "cotacao_do_dia": true,
-          "pct_nav": 11.202864
-        },
-        {
-          "ticker": "MDIA3",
-          "trade_id": "MDIA3_20261023",
-          "quantidade": 374,
-          "preco_medio": 17.608503,
-          "custo": 6585.58,
-          "preco": 16.639999,
-          "valor_mercado": 6223.36,
-          "nao_realizado": -362.22,
-          "nao_realizado_pct": -5.500199,
-          "cotacao_do_dia": true,
-          "pct_nav": 9.356458
-        },
-        {
-          "ticker": "RADL3",
-          "trade_id": "RADL3_20260519",
-          "quantidade": 388,
-          "preco_medio": 17.003711,
-          "custo": 6597.44,
-          "preco": 14.03,
-          "valor_mercado": 5443.64,
-          "nao_realizado": -1153.8,
-          "nao_realizado_pct": -17.488602,
-          "cotacao_do_dia": true,
-          "pct_nav": 8.184194
-        },
-        {
-          "ticker": "VULC3",
-          "trade_id": "VULC3_20261023",
-          "quantidade": 468,
-          "preco_medio": 14.067778,
-          "custo": 6583.72,
-          "preco": 11.21,
-          "valor_mercado": 5246.28,
-          "nao_realizado": -1337.44,
-          "nao_realizado_pct": -20.314351,
-          "cotacao_do_dia": true,
-          "pct_nav": 7.887475
+          "pct_nav": 8.921518
         },
         {
           "ticker": "SBFG3",
@@ -28991,12 +29332,38 @@
           "quantidade": 1260,
           "preco_medio": 5.230595,
           "custo": 6590.55,
-          "preco": 4.12,
-          "valor_mercado": 5191.2,
-          "nao_realizado": -1399.35,
-          "nao_realizado_pct": -21.232674,
+          "preco": 5.1,
+          "valor_mercado": 6426,
+          "nao_realizado": -164.55,
+          "nao_realizado_pct": -2.496757,
           "cotacao_do_dia": true,
-          "pct_nav": 7.804666
+          "pct_nav": 8.780868
+        },
+        {
+          "ticker": "MDIA3",
+          "trade_id": "MDIA3_20261023",
+          "quantidade": 374,
+          "preco_medio": 17.608503,
+          "custo": 6585.58,
+          "preco": 16.219999,
+          "valor_mercado": 6066.28,
+          "nao_realizado": -519.3,
+          "nao_realizado_pct": -7.88541,
+          "cotacao_do_dia": true,
+          "pct_nav": 8.289325
+        },
+        {
+          "ticker": "VULC3",
+          "trade_id": "VULC3_20261023",
+          "quantidade": 468,
+          "preco_medio": 14.067778,
+          "custo": 6583.72,
+          "preco": 11.42,
+          "valor_mercado": 5344.56,
+          "nao_realizado": -1239.16,
+          "nao_realizado_pct": -18.821578,
+          "cotacao_do_dia": true,
+          "pct_nav": 7.303124
         },
         {
           "ticker": "BEEF3",
@@ -29004,51 +29371,12 @@
           "quantidade": 1096,
           "preco_medio": 3.01,
           "custo": 3298.96,
-          "preco": 3.71,
-          "valor_mercado": 4066.16,
-          "nao_realizado": 767.2,
-          "nao_realizado_pct": 23.255814,
+          "preco": 4.03,
+          "valor_mercado": 4416.88,
+          "nao_realizado": 1117.92,
+          "nao_realizado_pct": 33.887043,
           "cotacao_do_dia": true,
-          "pct_nav": 6.113234
-        },
-        {
-          "ticker": "VIVT3",
-          "trade_id": "VIVT3_20260813",
-          "quantidade": 112,
-          "preco_medio": 29.4,
-          "custo": 3292.8,
-          "preco": 35.560001,
-          "valor_mercado": 3982.72,
-          "nao_realizado": 689.92,
-          "nao_realizado_pct": 20.952381,
-          "cotacao_do_dia": true,
-          "pct_nav": 5.987787
-        },
-        {
-          "ticker": "RANI3",
-          "trade_id": "RANI3_20261026",
-          "quantidade": 447,
-          "preco_medio": 7.38,
-          "custo": 3298.86,
-          "preco": 8.07,
-          "valor_mercado": 3607.29,
-          "nao_realizado": 308.43,
-          "nao_realizado_pct": 9.349593,
-          "cotacao_do_dia": true,
-          "pct_nav": 5.42335
-        },
-        {
-          "ticker": "TTEN3",
-          "trade_id": "TTEN3_20261026",
-          "quantidade": 302,
-          "preco_medio": 10.9,
-          "custo": 3291.8,
-          "preco": 11.85,
-          "valor_mercado": 3578.7,
-          "nao_realizado": 286.9,
-          "nao_realizado_pct": 8.715596,
-          "cotacao_do_dia": true,
-          "pct_nav": 5.380366
+          "pct_nav": 6.035487
         },
         {
           "ticker": "CEAB3",
@@ -29056,25 +29384,64 @@
           "quantidade": 453,
           "preco_medio": 7.27,
           "custo": 3293.31,
-          "preco": 7.88,
-          "valor_mercado": 3569.64,
-          "nao_realizado": 276.33,
-          "nao_realizado_pct": 8.390646,
+          "preco": 9.17,
+          "valor_mercado": 4154.01,
+          "nao_realizado": 860.7,
+          "nao_realizado_pct": 26.134801,
           "cotacao_do_dia": true,
-          "pct_nav": 5.366745
+          "pct_nav": 5.676286
         },
         {
-          "ticker": "KLBN4",
-          "trade_id": "KLBN4_20260518",
-          "quantidade": 1006,
-          "preco_medio": 3.28,
-          "custo": 3299.68,
-          "preco": 3.41,
-          "valor_mercado": 3430.46,
-          "nao_realizado": 130.78,
-          "nao_realizado_pct": 3.963415,
+          "ticker": "VVEO3",
+          "trade_id": "VVEO3_20261126",
+          "quantidade": 6734,
+          "preco_medio": 0.49,
+          "custo": 3299.66,
+          "preco": 0.6,
+          "valor_mercado": 4040.4,
+          "nao_realizado": 740.74,
+          "nao_realizado_pct": 22.44898,
           "cotacao_do_dia": true,
-          "pct_nav": 5.157496
+          "pct_nav": 5.521043
+        },
+        {
+          "ticker": "VIVT3",
+          "trade_id": "VIVT3_20260813",
+          "quantidade": 112,
+          "preco_medio": 29.4,
+          "custo": 3292.8,
+          "preco": 35.389999,
+          "valor_mercado": 3963.68,
+          "nao_realizado": 670.88,
+          "nao_realizado_pct": 20.37415,
+          "cotacao_do_dia": true,
+          "pct_nav": 5.416208
+        },
+        {
+          "ticker": "RANI3",
+          "trade_id": "RANI3_20261026",
+          "quantidade": 447,
+          "preco_medio": 7.38,
+          "custo": 3298.86,
+          "preco": 8.11,
+          "valor_mercado": 3625.17,
+          "nao_realizado": 326.31,
+          "nao_realizado_pct": 9.891599,
+          "cotacao_do_dia": true,
+          "pct_nav": 4.953648
+        },
+        {
+          "ticker": "TTEN3",
+          "trade_id": "TTEN3_20261026",
+          "quantidade": 302,
+          "preco_medio": 10.9,
+          "custo": 3291.8,
+          "preco": 11.78,
+          "valor_mercado": 3557.56,
+          "nao_realizado": 265.76,
+          "nao_realizado_pct": 8.073394,
+          "cotacao_do_dia": true,
+          "pct_nav": 4.861261
         },
         {
           "ticker": "VLID3",
@@ -29082,12 +29449,25 @@
           "quantidade": 216,
           "preco_medio": 15.25,
           "custo": 3294,
-          "preco": 14.88,
-          "valor_mercado": 3214.08,
-          "nao_realizado": -79.92,
-          "nao_realizado_pct": -2.42623,
+          "preco": 16.450001,
+          "valor_mercado": 3553.2,
+          "nao_realizado": 259.2,
+          "nao_realizado_pct": 7.868852,
           "cotacao_do_dia": true,
-          "pct_nav": 4.832181
+          "pct_nav": 4.855304
+        },
+        {
+          "ticker": "KLBN4",
+          "trade_id": "KLBN4_20260518",
+          "quantidade": 1006,
+          "preco_medio": 3.28,
+          "custo": 3299.68,
+          "preco": 3.37,
+          "valor_mercado": 3390.22,
+          "nao_realizado": 90.54,
+          "nao_realizado_pct": 2.743902,
+          "cotacao_do_dia": true,
+          "pct_nav": 4.632598
         },
         {
           "ticker": "GGPS3",
@@ -29095,105 +29475,105 @@
           "quantidade": 273,
           "preco_medio": 12.05,
           "custo": 3289.65,
-          "preco": 10.58,
-          "valor_mercado": 2888.34,
-          "nao_realizado": -401.31,
-          "nao_realizado_pct": -12.19917,
+          "preco": 12.27,
+          "valor_mercado": 3349.71,
+          "nao_realizado": 60.06,
+          "nao_realizado_pct": 1.825726,
           "cotacao_do_dia": true,
-          "pct_nav": 4.34245
+          "pct_nav": 4.577243
         },
         {
-          "ticker": "VIVA3",
-          "trade_id": "VIVA3_20261026",
-          "quantidade": 168,
-          "preco_medio": 19.53,
-          "custo": 3281.04,
-          "preco": 16.549999,
-          "valor_mercado": 2780.4,
-          "nao_realizado": -500.64,
-          "nao_realizado_pct": -15.258577,
+          "ticker": "PLPL3",
+          "trade_id": "PLPL3_20261127",
+          "quantidade": 654,
+          "preco_medio": 5.04,
+          "custo": 3296.16,
+          "preco": 4.88,
+          "valor_mercado": 3191.52,
+          "nao_realizado": -104.64,
+          "nao_realizado_pct": -3.174603,
           "cotacao_do_dia": true,
-          "pct_nav": 4.180169
+          "pct_nav": 4.361083
         }
       ]
     },
     "resultados": {
-      "realizado_acum": 13205.64,
+      "realizado_acum": 12261.88,
       "realizado_dia": 0,
-      "nao_realizado": -5219.08,
-      "nao_realizado_dia": -962.03,
-      "proventos_acum": 478.61,
+      "nao_realizado": 2320.89,
+      "nao_realizado_dia": 724.21,
+      "proventos_acum": 528.61,
       "proventos_dia": 0,
-      "cdi_acum": 3048.89,
-      "cdi_dia": 2.67,
+      "cdi_acum": 3070.45,
+      "cdi_dia": 5.29,
       "custos_acum": 0,
       "impostos_acum": 0,
-      "resultado_liquido": 11514.06,
-      "resultado_dia": -959.36,
+      "resultado_liquido": 18181.83,
+      "resultado_dia": 729.5,
       "aportes_acum": 5000,
       "retiradas_acum": 0
     },
     "rentabilidade": {
-      "cota": 1.21727814,
+      "cota": 1.33930543,
       "cotas": 54641.628524,
-      "rent_dia": -1.421834,
-      "rent_mes": 4.477385,
-      "rent_ano": 21.727814,
-      "rent_acum": 21.727814,
-      "rent_anualizada": 25.388233,
-      "ibov": 167538,
-      "ibov_dia": -1.342033,
-      "ibov_mes": -0.228678,
-      "ibov_ano": 4.359688,
-      "ibov_acum": 4.359688,
-      "ibov_anualizada": 5.032906,
+      "rent_dia": 1.006868,
+      "rent_mes": 14.950827,
+      "rent_ano": 33.930543,
+      "rent_acum": 33.930543,
+      "rent_anualizada": 38.508492,
+      "ibov": 178348.23,
+      "ibov_dia": 1.00538,
+      "ibov_mes": 6.208972,
+      "ibov_ano": 11.093398,
+      "ibov_acum": 11.093398,
+      "ibov_anualizada": 12.446106,
       "supera_ibov": true,
-      "alpha_acum": 17.368126,
-      "drawdown_atual": -8.724592,
+      "alpha_acum": 22.837145,
+      "drawdown_atual": 0,
       "max_drawdown": -12.882879,
       "max_drawdown_data": "2026-11-03"
     },
     "eficiencia": {
-      "operacoes_encerradas": 16,
+      "operacoes_encerradas": 18,
       "operacoes_abertas": 14,
-      "ordens_executadas": 63,
-      "vencedoras": 15,
-      "perdedoras": 1,
-      "taxa_acerto": 93.75,
-      "lucro_medio": 932.04,
-      "prejuizo_medio": -774.95,
-      "resultado_medio": 825.35,
-      "profit_factor": 18.040635,
-      "retorno_medio_capital_pct": 21.071371
+      "ordens_executadas": 68,
+      "vencedoras": 16,
+      "perdedoras": 2,
+      "taxa_acerto": 88.888889,
+      "lucro_medio": 884.85,
+      "prejuizo_medio": -947.87,
+      "resultado_medio": 681.22,
+      "profit_factor": 7.468089,
+      "retorno_medio_capital_pct": 18.249943
     },
     "conciliacao": {
-      "delta_nav": -959.36,
+      "delta_nav": 729.5,
       "componentes": {
-        "pnl_nao_realizado": -962.03,
+        "pnl_nao_realizado": 724.21,
         "resultado_realizado": 0,
         "proventos": 0,
-        "rendimento_cdi": 2.67,
+        "rendimento_cdi": 5.29,
         "custos": 0,
         "impostos": 0,
         "aportes": 0,
         "retiradas": 0,
         "eventos_societarios": 0
       },
-      "soma_componentes": -959.36,
+      "soma_componentes": 729.5,
       "residuo": 0
     },
     "validacoes": {
       "nav_igual_caixa_mais_vm": {
         "ok": true,
-        "detalhe": "NAV 66514.06 = Caixa 5840.31 + VM 60673.75"
+        "detalhe": "NAV 73181.83 = Caixa 11573.71 + VM 61608.12"
       },
       "variacao_explicada": {
         "ok": true,
-        "detalhe": "ΔNAV -959.36 − componentes -959.36 = resíduo 0"
+        "detalhe": "ΔNAV 729.5 − componentes 729.5 = resíduo 0"
       },
       "caixa_confere_ledger": {
         "ok": true,
-        "detalhe": "Caixa pelo ledger 5840.31 vs estado 5840.31"
+        "detalhe": "Caixa pelo ledger 11573.71 vs estado 11573.71"
       },
       "quantidades_conferem_ledger": {
         "ok": true,
@@ -29201,7 +29581,7 @@
       },
       "caixa_nao_negativo": {
         "ok": true,
-        "detalhe": "Caixa 5840.31"
+        "detalhe": "Caixa 11573.71"
       },
       "ordens_consistentes": {
         "ok": true,
@@ -29209,7 +29589,7 @@
       },
       "encadeamento_hash": {
         "ok": true,
-        "detalhe": "Encadeado a 2026-11-17"
+        "detalhe": "Encadeado a 2026-11-27"
       }
     },
     "conciliado": true,
@@ -29222,51 +29602,52 @@
         "nivel": null,
         "quantidade": 0,
         "preco": 0,
-        "valor": 2.67
+        "valor": 5.29
       }
     ],
     "lancamentos": [
-      "2026-11-18_RENDIMENTO_CDI"
+      "2026-11-30_RENDIMENTO_CDI"
     ],
     "entradas_utilizadas": {
       "precos": {
-        "KLBN4": 3.41,
-        "CVCB3": 0.78,
-        "MGLU3": 8.32,
-        "PLPL3": 4.28,
-        "ANIM3": 2.43,
-        "SAPR11": 33.790001,
-        "SUZB3": 55.599998,
-        "CEAB3": 7.88,
-        "CYRE3": 19.1,
-        "VULC3": 11.21,
-        "TTEN3": 11.85,
-        "RAIL3": 16.74,
-        "ECOR3": 5.91,
-        "GGPS3": 10.58,
-        "SBFG3": 4.12,
-        "VIVT3": 35.560001,
-        "MDIA3": 16.639999,
-        "VIVA3": 16.549999,
-        "POMO4": 3.78,
-        "SLCE3": 17.879999,
-        "BEEF3": 3.71,
-        "RANI3": 8.07,
-        "PGMN3": 2.37,
-        "KEPL3": 6.6,
-        "RADL3": 14.03,
-        "SAPR4": 6.65,
-        "BBDC4": 14.08,
-        "KLBN11": 17.129999,
-        "VLID3": 14.88
+        "MDIA3": 16.219999,
+        "SBFG3": 5.1,
+        "BBDC4": 16.049999,
+        "POMO4": 3.74,
+        "BEEF3": 4.03,
+        "RADL3": 17.57,
+        "KLBN11": 16.76,
+        "VIVT3": 35.389999,
+        "VLID3": 16.450001,
+        "CVCB3": 0.92,
+        "SLCE3": 16.780001,
+        "MGLU3": 12.16,
+        "PGMN3": 2.96,
+        "SUZB3": 53.060001,
+        "PLPL3": 4.88,
+        "SAPR11": 35.580002,
+        "VULC3": 11.42,
+        "VIVA3": 17.790001,
+        "RAIL3": 17.969999,
+        "GGPS3": 12.27,
+        "KEPL3": 7.64,
+        "RANI3": 8.11,
+        "TTEN3": 11.78,
+        "CYRE3": 22.99,
+        "SAPR4": 6.89,
+        "ANIM3": 3.2,
+        "VVEO3": 0.6,
+        "CEAB3": 9.17,
+        "ECOR3": 8.24,
+        "KLBN4": 3.37
       },
-      "ibov": 167538,
+      "ibov": 178348.23,
       "proventos": [],
       "proventos_retroativos": [],
       "eventos_societarios": []
     },
-    "hash_anterior": "eb539e20fb5ede7298e44b165d07b3e3e97dc0e657b6c9247ea9049d90bd1314",
-    "hash": "25111346405bfe9cf4e9563985ba726f2ee6e6631969d57afacb09d96b2020f7"
+    "hash_anterior": "cae0b3dac7f24824ab50e45b9a85d10ebc4a77b764e5eae23c7bc5f62c61ecf0",
+    "hash": "05b284b896c3b5088366b1fb85e2a1e4f517529601da91f53ed7b4ddcaf9d50e"
   },
   "ledger": [
     {
@@ -33807,6 +34188,21 @@
       "trade_id": "VLID3_20261026",
       "nivel": null,
       "quantidade": 216,
+      "preco": 0.179557,
+      "valor_caixa": 38.78,
+      "descricao": "Dividendo VLID3 (R$ 0.179557/ação)",
+      "data_original": "2026-11-17",
+      "motivo": null,
+      "hash": "291c7d3297b759fa22d40a7af3b0ac0367c0d5f2bcf03460324d4b5435002273"
+    },
+    {
+      "id": "2026-11-17_PROVENTO_VLID3_20261026_DIVIDEND",
+      "data": "2026-11-17",
+      "tipo": "PROVENTO",
+      "ticker": "VLID3",
+      "trade_id": "VLID3_20261026",
+      "nivel": null,
+      "quantidade": 216,
       "preco": 0.18,
       "valor_caixa": 38.88,
       "descricao": "Dividendo VLID3 (R$ 0.180000/ação)",
@@ -33823,11 +34219,206 @@
       "nivel": null,
       "quantidade": 0,
       "preco": 0,
-      "valor_caixa": 2.67,
-      "descricao": "Rendimento 90% CDI sobre caixa (R$ 5837.64)",
+      "valor_caixa": 2.69,
+      "descricao": "Rendimento 90% CDI sobre caixa (R$ 5876.42)",
       "data_original": "2026-11-18",
       "motivo": null,
-      "hash": "1e5a36f487916d4ad832cbcf6ffbeba9b9baf969c34cd7a951bd9866fa398615"
+      "hash": "97efea01720ea5864148dee3f7ca866cd7a5447928e722a04eb2813fb23802fe"
+    },
+    {
+      "id": "2026-11-19_RENDIMENTO_CDI",
+      "data": "2026-11-19",
+      "tipo": "RENDIMENTO_CDI",
+      "ticker": null,
+      "trade_id": null,
+      "nivel": null,
+      "quantidade": 0,
+      "preco": 0,
+      "valor_caixa": 2.69,
+      "descricao": "Rendimento 90% CDI sobre caixa (R$ 5879.11)",
+      "data_original": "2026-11-19",
+      "motivo": null,
+      "hash": "7c51a56c205059761a6fb327f92eb60665a592f3ec80a1a89b4a90a8ce2440fc"
+    },
+    {
+      "id": "2026-11-23_RENDIMENTO_CDI",
+      "data": "2026-11-23",
+      "tipo": "RENDIMENTO_CDI",
+      "ticker": null,
+      "trade_id": null,
+      "nivel": null,
+      "quantidade": 0,
+      "preco": 0,
+      "valor_caixa": 2.69,
+      "descricao": "Rendimento 90% CDI sobre caixa (R$ 5881.80)",
+      "data_original": "2026-11-23",
+      "motivo": null,
+      "hash": "8fc6c6a1ad7d9273b24d38c581f8a92aba7c2e3858758952a9ed946e312dac41"
+    },
+    {
+      "id": "2026-11-23_PROVENTO_MDIA3_20261023_DIVIDEND",
+      "data": "2026-11-23",
+      "tipo": "PROVENTO",
+      "ticker": "MDIA3",
+      "trade_id": "MDIA3_20261023",
+      "nivel": null,
+      "quantidade": 374,
+      "preco": 0.03,
+      "valor_caixa": 11.22,
+      "descricao": "Dividendo MDIA3 (R$ 0.030000/ação)",
+      "data_original": "2026-11-23",
+      "motivo": null,
+      "hash": "50a2801d997fb334c748e470955726f32519f9aad2c5936dca356f53af075760"
+    },
+    {
+      "id": "2026-11-24_RENDIMENTO_CDI",
+      "data": "2026-11-24",
+      "tipo": "RENDIMENTO_CDI",
+      "ticker": null,
+      "trade_id": null,
+      "nivel": null,
+      "quantidade": 0,
+      "preco": 0,
+      "valor_caixa": 2.69,
+      "descricao": "Rendimento 90% CDI sobre caixa (R$ 5895.71)",
+      "data_original": "2026-11-24",
+      "motivo": null,
+      "hash": "096f9425abe576bb62dc88748c31ca4c236e6cb68e97463ea1d55758386a10ec"
+    },
+    {
+      "id": "2026-11-25_RENDIMENTO_CDI",
+      "data": "2026-11-25",
+      "tipo": "RENDIMENTO_CDI",
+      "ticker": null,
+      "trade_id": null,
+      "nivel": null,
+      "quantidade": 0,
+      "preco": 0,
+      "valor_caixa": 2.7,
+      "descricao": "Rendimento 90% CDI sobre caixa (R$ 5898.40)",
+      "data_original": "2026-11-25",
+      "motivo": null,
+      "hash": "58598524674a87b13763606b13962ef2a2b3e9164f51bceb3c743e888f769b09"
+    },
+    {
+      "id": "2026-11-26_RENDIMENTO_CDI",
+      "data": "2026-11-26",
+      "tipo": "RENDIMENTO_CDI",
+      "ticker": null,
+      "trade_id": null,
+      "nivel": null,
+      "quantidade": 0,
+      "preco": 0,
+      "valor_caixa": 2.7,
+      "descricao": "Rendimento 90% CDI sobre caixa (R$ 5901.10)",
+      "data_original": "2026-11-26",
+      "motivo": null,
+      "hash": "a8b8a5cb3cf9dc0e003541fbf620c22c97fb0f1a1a521c1d10be633c0d1366c5"
+    },
+    {
+      "id": "2026-11-26_VENDA_RADL3_20260519",
+      "data": "2026-11-26",
+      "tipo": "VENDA",
+      "ticker": "RADL3",
+      "trade_id": "RADL3_20260519",
+      "nivel": null,
+      "quantidade": 388,
+      "preco": 17.46,
+      "valor_caixa": 6774.48,
+      "descricao": "Venda RADL3 (GAIN_IFR50_PM)",
+      "data_original": "2026-11-26",
+      "motivo": "GAIN_IFR50_PM",
+      "hash": "29273688d15aed4f00cff0540d30d10222394a5754b0cc4b001aca072ad9b7bf"
+    },
+    {
+      "id": "2026-11-26_COMPRA_VIVA3_20261026_E2",
+      "data": "2026-11-26",
+      "tipo": "COMPRA",
+      "ticker": "VIVA3",
+      "trade_id": "VIVA3_20261026",
+      "nivel": 2,
+      "quantidade": 199,
+      "preco": 16.54,
+      "valor_caixa": -3291.46,
+      "descricao": "Compra E2 VIVA3",
+      "data_original": "2026-11-26",
+      "motivo": null,
+      "hash": "8dd1b6ddbbc7cc13f1785115e4b085d972bc1efc6e25b36e25d9d1cc97743b62"
+    },
+    {
+      "id": "2026-11-26_COMPRA_VVEO3_20261126_E1",
+      "data": "2026-11-26",
+      "tipo": "COMPRA",
+      "ticker": "VVEO3",
+      "trade_id": "VVEO3_20261126",
+      "nivel": 1,
+      "quantidade": 6734,
+      "preco": 0.49,
+      "valor_caixa": -3299.66,
+      "descricao": "Compra E1 VVEO3",
+      "data_original": "2026-11-26",
+      "motivo": null,
+      "hash": "86e2feea16706598a5bd8d73d62d86f73fddeaaddbb31326951854310e5e654d"
+    },
+    {
+      "id": "2026-11-27_RENDIMENTO_CDI",
+      "data": "2026-11-27",
+      "tipo": "RENDIMENTO_CDI",
+      "ticker": null,
+      "trade_id": null,
+      "nivel": null,
+      "quantidade": 0,
+      "preco": 0,
+      "valor_caixa": 2.78,
+      "descricao": "Rendimento 90% CDI sobre caixa (R$ 6087.16)",
+      "data_original": "2026-11-27",
+      "motivo": null,
+      "hash": "1d6ef16cdafdc9049b49fca46f849d06ccaadb6800c36c7b4504643618892a1e"
+    },
+    {
+      "id": "2026-11-27_VENDA_PLPL3_20261023",
+      "data": "2026-11-27",
+      "tipo": "VENDA",
+      "ticker": "PLPL3",
+      "trade_id": "PLPL3_20261023",
+      "nivel": null,
+      "quantidade": 1741,
+      "preco": 5.04,
+      "valor_caixa": 8774.64,
+      "descricao": "Venda PLPL3 (GAIN_E3_10PCT)",
+      "data_original": "2026-11-27",
+      "motivo": "GAIN_E3_10PCT",
+      "hash": "21a018f823515d1c651d1feb870e4c1705a70e2eed9d0b5385b1604dacf340d7"
+    },
+    {
+      "id": "2026-11-27_COMPRA_PLPL3_20261127_E1",
+      "data": "2026-11-27",
+      "tipo": "COMPRA",
+      "ticker": "PLPL3",
+      "trade_id": "PLPL3_20261127",
+      "nivel": 1,
+      "quantidade": 654,
+      "preco": 5.04,
+      "valor_caixa": -3296.16,
+      "descricao": "Compra E1 PLPL3",
+      "data_original": "2026-11-27",
+      "motivo": null,
+      "hash": "1edd9d9eba3d29c65ef1ecf22921e15002b4fcc83335e1b79362d61d4a6aa04d"
+    },
+    {
+      "id": "2026-11-30_RENDIMENTO_CDI",
+      "data": "2026-11-30",
+      "tipo": "RENDIMENTO_CDI",
+      "ticker": null,
+      "trade_id": null,
+      "nivel": null,
+      "quantidade": 0,
+      "preco": 0,
+      "valor_caixa": 5.29,
+      "descricao": "Rendimento 90% CDI sobre caixa (R$ 11568.42)",
+      "data_original": "2026-11-30",
+      "motivo": null,
+      "hash": "8e57e3c9a0d93c811db706572453359486738f04d8036df4a7dc36fd9f7503da"
     }
   ],
   "evolucao": [
@@ -36013,22 +36604,92 @@
     },
     {
       "data": "2026-11-17",
-      "patrimonio_total": 67473.42,
-      "caixa_livre": 5837.64,
+      "patrimonio_total": 67512.2,
+      "caixa_livre": 5876.42,
       "valor_mercado_posicoes": 61635.78,
       "capital_alocado": 65892.83,
       "lucro_realizado_acumulado": 13205.64,
-      "variacao_pct_total": 23.48,
+      "variacao_pct_total": 23.55,
       "quantidade_ativos_posicionados": 14
     },
     {
       "data": "2026-11-18",
-      "patrimonio_total": 66514.06,
-      "caixa_livre": 5840.31,
+      "patrimonio_total": 66552.86,
+      "caixa_livre": 5879.11,
       "valor_mercado_posicoes": 60673.75,
       "capital_alocado": 65892.83,
       "lucro_realizado_acumulado": 13205.64,
-      "variacao_pct_total": 21.73,
+      "variacao_pct_total": 21.8,
+      "quantidade_ativos_posicionados": 14
+    },
+    {
+      "data": "2026-11-19",
+      "patrimonio_total": 65514.45,
+      "caixa_livre": 5881.8,
+      "valor_mercado_posicoes": 59632.65,
+      "capital_alocado": 65892.83,
+      "lucro_realizado_acumulado": 13205.64,
+      "variacao_pct_total": 19.9,
+      "quantidade_ativos_posicionados": 14
+    },
+    {
+      "data": "2026-11-23",
+      "patrimonio_total": 65279.24,
+      "caixa_livre": 5895.71,
+      "valor_mercado_posicoes": 59383.53,
+      "capital_alocado": 65892.83,
+      "lucro_realizado_acumulado": 13205.64,
+      "variacao_pct_total": 19.47,
+      "quantidade_ativos_posicionados": 14
+    },
+    {
+      "data": "2026-11-24",
+      "patrimonio_total": 64708.77,
+      "caixa_livre": 5898.4,
+      "valor_mercado_posicoes": 58810.37,
+      "capital_alocado": 65892.83,
+      "lucro_realizado_acumulado": 13205.64,
+      "variacao_pct_total": 18.42,
+      "quantidade_ativos_posicionados": 14
+    },
+    {
+      "data": "2026-11-25",
+      "patrimonio_total": 66220.26,
+      "caixa_livre": 5901.1,
+      "valor_mercado_posicoes": 60319.16,
+      "capital_alocado": 65892.83,
+      "lucro_realizado_acumulado": 13205.64,
+      "variacao_pct_total": 21.19,
+      "quantidade_ativos_posicionados": 14
+    },
+    {
+      "data": "2026-11-26",
+      "patrimonio_total": 70496,
+      "caixa_livre": 6087.16,
+      "valor_mercado_posicoes": 64408.84,
+      "capital_alocado": 65886.51,
+      "lucro_realizado_acumulado": 13382.68,
+      "variacao_pct_total": 29.02,
+      "quantidade_ativos_posicionados": 14
+    },
+    {
+      "data": "2026-11-27",
+      "patrimonio_total": 72452.33,
+      "caixa_livre": 11568.42,
+      "valor_mercado_posicoes": 60883.91,
+      "capital_alocado": 59287.23,
+      "lucro_realizado_acumulado": 12261.88,
+      "variacao_pct_total": 32.6,
+      "quantidade_ativos_posicionados": 14
+    },
+    {
+      "data": "2026-11-30",
+      "patrimonio_total": 73181.83,
+      "caixa_livre": 11573.71,
+      "valor_mercado_posicoes": 61608.12,
+      "capital_alocado": 59287.23,
+      "lucro_realizado_acumulado": 12261.88,
+      "variacao_pct_total": 33.93,
       "quantidade_ativos_posicionados": 14
     }
   ],
