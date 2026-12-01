@@ -2800,7 +2800,7 @@ body.theme-light .val-table th {
 body.theme-light .val-table td { border-bottom: 1px solid rgba(9, 9, 11, 0.06); }
 .val-table tbody tr { transition: background 0.12s ease; }
 .val-table tbody tr:hover td { background: var(--hover-bg); }
-.val-tag { border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 500; letter-spacing: 0.01em; }
+.val-tag { border-radius: 4px; padding: 3px 8px; font-size: 11px; font-weight: 500; letter-spacing: 0.01em; }
 
 /* Modal de tela cheia — Glass + backdrop escurecido */
 .chart-box.fullscreen-card {
