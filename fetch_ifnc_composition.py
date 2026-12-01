@@ -12,7 +12,7 @@ import json
 import logging
 import requests
 import psycopg2
-from datetime import datetime
+from datetime import datetime, timedelta
 from dotenv import load_dotenv
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
@@ -210,20 +210,23 @@ def fetch_and_calculate_ifnc():
     # Busca pontuação/cotação oficial do IFNC via ETF FIND11.SA
     ifnc_close_val = None
     try:
-        import yfinance as yf
-        dt_obj = datetime.strptime(str(portfolio_date)[:10], "%Y-%m-%d")
-        df_find = yf.download("FIND11.SA", start=(dt_obj - timedelta(days=5)).strftime("%Y-%m-%d"), end=(dt_obj + timedelta(days=2)).strftime("%Y-%m-%d"), progress=False)
-        if not df_find.empty:
-            closes = df_find["Close"]
-            if hasattr(closes, "columns"):
-                closes = closes.iloc[:, 0]
-            closes = closes.dropna()
+        headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+        r_find = requests.get("https://query1.finance.yahoo.com/v8/finance/chart/FIND11.SA?range=1mo&interval=1d", headers=headers, timeout=12)
+        if r_find.status_code == 200:
+            res_find = r_find.json()["chart"]["result"][0]
+            ts_list = res_find.get("timestamp", [])
+            cl_list = res_find["indicators"]["quote"][0].get("close", [])
             str_dt = str(portfolio_date)[:10]
-            matching = [float(v) for idx, v in closes.items() if idx.strftime("%Y-%m-%d") == str_dt]
+            valid_closes = []
+            for ts_val, c_val in zip(ts_list, cl_list):
+                if c_val is not None:
+                    d_str = datetime.utcfromtimestamp(ts_val).strftime("%Y-%m-%d")
+                    valid_closes.append((d_str, round(float(c_val), 2)))
+            matching = [v for d_s, v in valid_closes if d_s == str_dt]
             if matching:
-                ifnc_close_val = round(matching[-1], 2)
-            elif len(closes) > 0:
-                ifnc_close_val = round(float(closes.iloc[-1]), 2)
+                ifnc_close_val = matching[-1]
+            elif valid_closes:
+                ifnc_close_val = valid_closes[-1][1]
     except Exception as e_find:
         logging.warning(f"Falha ao buscar cotação FIND11.SA: {e_find}")
 

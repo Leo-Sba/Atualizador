@@ -12,7 +12,7 @@ import json
 import base64
 import requests
 import psycopg2
-from datetime import datetime
+from datetime import datetime, timedelta
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -227,20 +227,23 @@ def calculate_and_save_ibov_pe():
     # Busca pontuação de fechamento do IBOV (^BVSP) para manter ibov_daily_consolidated atualizado
     ibov_close_val = None
     try:
-        import yfinance as yf
-        dt_obj = datetime.strptime(str(portfolio_date)[:10], "%Y-%m-%d")
-        df_bvsp = yf.download("^BVSP", start=(dt_obj - timedelta(days=5)).strftime("%Y-%m-%d"), end=(dt_obj + timedelta(days=2)).strftime("%Y-%m-%d"), progress=False)
-        if not df_bvsp.empty:
-            closes = df_bvsp["Close"]
-            if hasattr(closes, "columns"):
-                closes = closes.iloc[:, 0]
-            closes = closes.dropna()
+        headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+        r_bvsp = requests.get("https://query1.finance.yahoo.com/v8/finance/chart/%5EBVSP?range=1mo&interval=1d", headers=headers, timeout=12)
+        if r_bvsp.status_code == 200:
+            res_bvsp = r_bvsp.json()["chart"]["result"][0]
+            ts_list = res_bvsp.get("timestamp", [])
+            cl_list = res_bvsp["indicators"]["quote"][0].get("close", [])
             str_dt = str(portfolio_date)[:10]
-            matching = [float(v) for idx, v in closes.items() if idx.strftime("%Y-%m-%d") == str_dt]
+            valid_closes = []
+            for ts_val, c_val in zip(ts_list, cl_list):
+                if c_val is not None:
+                    d_str = datetime.utcfromtimestamp(ts_val).strftime("%Y-%m-%d")
+                    valid_closes.append((d_str, round(float(c_val), 2)))
+            matching = [v for d_s, v in valid_closes if d_s == str_dt]
             if matching:
-                ibov_close_val = round(matching[-1], 2)
-            elif len(closes) > 0:
-                ibov_close_val = round(float(closes.iloc[-1]), 2)
+                ibov_close_val = matching[-1]
+            elif valid_closes:
+                ibov_close_val = valid_closes[-1][1]
     except Exception as e_bvsp:
         print(f"Aviso: falha ao buscar fechamento ^BVSP: {e_bvsp}")
 
