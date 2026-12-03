@@ -556,7 +556,8 @@ function fecharDia({ estadoAnterior, data, lancamentosBase = [], precos = {}, ib
       ibov: ibov || null,
       proventos: proventos.map(p => ({ ticker: p.ticker, valor_por_acao: Number(p.valor_por_acao), tipo: p.tipo || 'DIVIDEND' })),
       proventos_retroativos: proventosRetroativos.map(p => ({ ticker: p.ticker, trade_id: p.trade_id, quantidade: Number(p.quantidade), valor_por_acao: Number(p.valor_por_acao), tipo: p.tipo || 'DIVIDEND', data_ex: p.data_ex })),
-      eventos_societarios: eventos.map(e => ({ ticker: e.ticker, multiplicador: e.multiplicador, descricao: e.descricao || '' }))
+      eventos_societarios: eventos.map(e => ({ ticker: e.ticker, multiplicador: e.multiplicador, descricao: e.descricao || '' })),
+      cdi_dia: cdiDia || 0
     },
     hash_anterior: prev.hash || null
   };
